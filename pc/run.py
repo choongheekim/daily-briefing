@@ -532,8 +532,11 @@ def attach(post, cands, picks):
 
 
 def caption_text(post, ch, credits, used_sa):
-    cap = post["caption"].strip()
     o = post["cards"][-1]
+    cap = str(post.get("caption") or "").strip()
+    if not cap:                                   # 본문이 비어 있으면 표지 제목·소제목으로 대신
+        cv = post["cards"][0]
+        cap = (str(cv.get("title") or "").replace("\n", " ") + "\n" + str(cv.get("sub") or "")).strip()
     cap += f"\n\n💬 {ch['label_short']}의 한마디\n“{o['punch']}”\n{o['opinion']}"
     srcs = []
     for c in post["cards"]:
@@ -587,6 +590,10 @@ def make_post(cid, slot, test):
             checked = claude_json(prompts.FACT.format(now=datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
                                                       draft=json.dumps(post, ensure_ascii=False)),
                                   tools="WebSearch,WebFetch", max_turns=40)
+            for k_, v_ in post.items():           # 검수 결과에서 빠진 항목(caption 등)은 초안 값으로 채움
+                if k_ not in checked or checked[k_] in (None, "", [], {}):
+                    checked[k_] = v_
+                    log(f"[{cid}] 사실 확인 결과에 '{k_}'가 없어 초안 값 사용")
             validate(checked)
             log(f"[{cid}] 사실 확인 완료({time.time() - t1:.0f}초): {checked.get('fact_notes', [])}")
             post = checked
