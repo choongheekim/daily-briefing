@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-01",
+ "code": "JANGMOUTH",
+ "channel": "left",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "국민의힘 · 장동혁 발언 분석",
+   "title": [
+    "‘탈옥’ 119번",
+    "외친 장동혁"
+   ],
+   "sub": "6~30일 공식석상 31곳 발언,\n경향신문이 단어 빈도를 분석했어요",
+   "sticker": [
+    "탈옥",
+    "발포",
+    "탄핵"
+   ],
+   "sources": [
+    "경향신문",
+    "서울신문"
+   ],
+   "photo_subject": "장동혁",
+   "photo_query": "Jang Dong-hyuk",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: frakorea / CC BY 2.0",
+    "title": "File:Seoul-National.Assembly-02.jpg",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "numbers",
+   "title": "숫자로 보는 발언",
+   "items": [
+    {
+     "value": "119번",
+     "label": "‘탈옥’ 단어\n사용 횟수"
+    },
+    {
+     "value": "31곳",
+     "label": "분석 대상\n공식석상"
+    },
+    {
+     "value": "93번",
+     "label": "‘탄핵’\n사용 횟수"
+    },
+    {
+     "value": "79번",
+     "label": "‘독재’\n사용 횟수"
+    }
+   ],
+   "sources": [
+    "경향신문"
+   ],
+   "photo_subject": null,
+   "photo_query": null
+  },
+  {
+   "type": "timeline",
+   "title": "주요 발언 흐름",
+   "items": [
+    {
+     "date": "11.9",
+     "text": "청와대 앞 최고위에서 대통령이 ‘탈옥 프로젝트’를 감행하면 **탄핵 프로젝트**가 시동을 걸 것이라는 취지로 말했어요"
+    },
+    {
+     "date": "11.16",
+     "text": "청와대 앞 최고위에서 국무위원·재판 판사를 ‘탈옥죄의 공범’이라고 지목했어요"
+    },
+    {
+     "date": "11.28",
+     "text": "대전 집회에서 재판 재개를 촉구하며 ‘국민의 발포 명령’이라고 말했어요"
+    },
+    {
+     "date": "11.29",
+     "text": "경북 문경 규탄대회에 의원 7명이 참석했어요"
+    },
+    {
+     "date": "11.30",
+     "text": "경향신문이 ‘탈옥’ 119번 등 발언 빈도를 **분석·보도**했어요"
+    }
+   ],
+   "sources": [
+    "경향신문",
+    "서울신문"
+   ],
+   "photo_subject": "국민의힘",
+   "photo_query": "People Power Party Korea",
+   "photo": {
+    "path": "photo2.jpg",
+    "credit": "Photo: 대한민국 국회 / KOGL Type 1",
+    "title": "File:22nd National Assembly First-Elected Members’ Legislative Research Conferen",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "무엇이 문제인가",
+   "body": [
+    "경향신문 분석에 따르면 장 대표는 특검법 통과 이후 공식석상 31곳에서 **‘탈옥’ 119번**, ‘탄핵’ 93번, ‘독재’ 79번을 썼어요.",
+    "국민의힘은 조작기소 특검법을 **‘이재명 탈옥법’**이라 부르며 이재명 대통령 재판 재개를 요구하고 있어요."
+   ],
+   "note": {
+    "label": "주의",
+    "text": "발언의 법적 평가는 아직 확정된 게 없고, 비판은 보도와 야당 쪽 주장이에요."
+   },
+   "sources": [
+    "경향신문",
+    "서울신문"
+   ],
+   "photo_subject": "장동혁",
+   "photo_query": "Jang Dong-hyuk speech"
+  },
+  {
+   "type": "debate",
+   "title": "여야는 어떻게 보나",
+   "lead": "특검법과 장외 집회 발언을 둘러싼 공방이 이어지고 있어요.",
+   "left": {
+    "label": "국민의힘",
+    "points": [
+     "특검법은 100% 위헌이라는 입장",
+     "헌법소원 제기 검토"
+    ]
+   },
+   "right": {
+    "label": "더불어민주당",
+    "points": [
+     "한병도 원내대표 등 장외 집회 비판",
+     "탄핵 주장에 발언 취소·사과 요구"
+    ]
+   },
+   "foot": "익명의 초선 의원이 집회 효용이 크지 않다고 했고, 참석 의원은 대전 20명 안팎에서 문경·상주 7명으로 줄었다고 보도됐어요.",
+   "sources": [
+    "경향신문",
+    "서울신문"
+   ],
+   "photo_subject": "국회의사당 (대한민국)",
+   "photo_query": "National Assembly Proceeding Hall",
+   "photo": {
+    "path": "photo4.jpg",
+    "credit": "Photo: Official White House Photo / Public domain",
+    "title": "File:President Trump addresses the South Korean National Assembly 2017.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "outro",
+   "big": "12.3",
+   "title": "다음에 볼 것\n계엄 2주기",
+   "body": "국민의힘은 12·3 당일에는 집회를 열지 않기로 했고, 2일 서울 대법원 인근, 5일 영주, 6일 구미 집회가 이어져요. 장 대표의 발언 수위가 이어질지가 관전 포인트예요.",
+   "punch": "‘탈옥’은 119번, ‘민생’은 12번. 구호가 먼저인 걸까.",
+   "opinion": "계엄 2주기를 앞두고 ‘탈옥’과 ‘발포 명령’ 같은 말이 이어지는 걸 보면 걱정이 돼요. 재판 재개를 주장하더라도 거친 구호보다 설득이 먼저라고 봐요. 같은 기간 ‘민생’이 12번뿐이었다는 점도 아쉬워요.",
+   "sources": [
+    "경향신문",
+    "서울신문"
+   ]
+  }
+ ],
+ "reel": {
+  "hook": "‘탈옥’ 119번, 누가 외쳤나",
+  "lines": [
+   {
+    "say": "경향신문 분석으로는 장동혁 대표가 공식석상 31곳에서 ‘탈옥’을 119번 썼어요.",
+    "show": {
+     "type": "number",
+     "label": "‘탈옥’ 사용 횟수",
+     "value": "119",
+     "unit": "번"
+    }
+   },
+   {
+    "say": "같은 기간 ‘민생’은 12번인데 ‘탈옥’은 119번, 내 눈엔 균형이 안 맞아 보여요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "민생 12번\n탈옥 119번"
+    }
+   },
+   {
+    "say": "국민의힘은 특검법을 ‘탈옥법’이라며 재판 재개를 요구하고, 민주당은 탄핵 주장에 발언 취소와 사과를 요구했어요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "국민의힘",
+      "재판 재개 촉구"
+     ],
+     "b": [
+      "민주당",
+      "발언 취소 요구"
+     ]
+    }
+   },
+   {
+    "say": "탈옥 119번에 탄핵 93번, 독재 79번이고, 대전에선 ‘국민의 발포 명령’이라고 말했어요.",
+    "show": {
+     "type": "steps",
+     "label": "주요 발언",
+     "items": [
+      [
+       "11.9",
+       "탄핵 프로젝트",
+       1
+      ],
+      [
+       "11.16",
+       "공범 지목",
+       1
+      ],
+      [
+       "11.28",
+       "발포 명령 발언",
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "say": "이 말들이 민심을 얻는 데 도움이 될지, 내 눈엔 의문이에요.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "민심 얻기?\n의문이에요"
+    }
+   }
+  ],
+  "teaser": "구호 119번, 민생 12번",
+  "yt_title": "장동혁 ‘탈옥’ 119번… ‘민생’은 12번",
+  "comment": "재판 재개 요구, 강경 발언 수위가 지나치다고 보시나요 정당하다고 보시나요? 👇"
+ }
+}
