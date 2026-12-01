@@ -1,0 +1,193 @@
+{
+ "date": "2026-12-01",
+ "code": "BOOTS",
+ "channel": "right",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "대통령실 · 등산화 논란",
+   "title": [
+    "밑창 떨어진",
+    "대통령 등산화"
+   ],
+   "sub": "20년 신었다던 등산화 출시 시점 공방,\n청와대가 라벨까지 공개했어요",
+   "sticker": [
+    "등산화",
+    "라벨",
+    "해명"
+   ],
+   "photo_subject": "이재명",
+   "photo_query": "Lee Jae-myung",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: 대한민국 국회 / KOGL Type 1",
+    "title": "File:20220214 현충원 참배.jpg",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "story",
+   "title": "무슨 일이었나",
+   "body": [
+    "이재명 대통령이 11월 29일 청와대 출입기자단과 북악산을 오르다 **밑창이 떨어진 등산화**가 드러났어요. 언제 산 신발이냐는 질문에 대통령은 약 20년쯤 됐을 거라고 답했어요.",
+    "이후 SNS에서 생성형 AI 분석을 근거로 해당 신발이 2018년 출시 모델이라는 주장이 나왔고, 일각에서 **'거짓'이라는 주장**으로 번졌어요(파이낸셜뉴스, 오마이뉴스)."
+   ],
+   "note": {
+    "label": "쟁점",
+    "text": "신발이 **언제 출시된 제품인지**가 논란의 핵심이에요."
+   },
+   "sources": [
+    "파이낸셜뉴스",
+    "오마이뉴스",
+    "헤럴드경제"
+   ],
+   "photo_subject": "대한민국 대통령실",
+   "photo_query": "Cheong Wa Dae",
+   "photo": {
+    "path": "photo1.jpg",
+    "credit": "Photo: 문화체육관광부 해외문화홍보원 코리아넷 전한 / CC BY-SA 2.0",
+    "title": "File:CheongWaDae 20220407 06.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "청와대의 해명",
+   "body": [
+    "청와대는 1일 등산화 **라벨 사진과 품번(90607)을 공개**하며 캠프라인의 ‘크로노스’ 제품으로 2007년부터 판매됐다고 밝혔어요.",
+    "2018년 출시된 ‘헬리오스’라는 SNS 주장은 사실이 아니라는 입장이에요(파이낸셜뉴스, 오마이뉴스)."
+   ],
+   "note": {
+    "label": "확인된 것",
+    "text": "해명은 **청와대 측 공개 자료** 기준이고, 제조사의 별도 확인은 보도에서 확인되지 않았어요."
+   },
+   "sources": [
+    "파이낸셜뉴스",
+    "오마이뉴스",
+    "헤럴드경제"
+   ],
+   "photo_subject": null,
+   "photo_query": "Hiking boots",
+   "photo": {
+    "path": "photo2.jpg",
+    "credit": "Photo: Jjanhone / CC BY-SA 4.0",
+    "title": "File:Arcteryx Acrux Trail women trekking boots.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "debate",
+   "title": "공방 포인트",
+   "lead": "신발 한 켤레를 두고 대통령의 말이 맞느냐는 공방으로 번졌어요.",
+   "left": {
+    "label": "SNS 일각 주장",
+    "points": [
+     "2018년 출시 모델로 보인다는 주장",
+     "AI 분석 답변을 근거로 제시"
+    ]
+   },
+   "right": {
+    "label": "청와대",
+    "points": [
+     "라벨·품번 공개로 2007년 제품 주장",
+     "2018년 출시설은 사실 아니라는 입장"
+    ]
+   },
+   "foot": "의혹은 SNS 게시물 등 온라인에서 나오고, 청와대는 공개 자료로 반박하는 구도예요. 양측 주장은 기사 보도 기준이에요.",
+   "sources": [
+    "파이낸셜뉴스",
+    "오마이뉴스",
+    "헤럴드경제"
+   ],
+   "photo_subject": null,
+   "photo_query": "National Assembly Proceeding Hall",
+   "photo": {
+    "path": "photo3.jpg",
+    "credit": "Photo: Wernersding / CC BY-SA 4.0",
+    "title": "File:Alte DDR Wanderschuhe1.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "outro",
+   "big": "12.1",
+   "title": "다음에 볼 것\n해명 검증 여부",
+   "body": "청와대가 라벨 사진과 품번을 공개했지만 제조사의 별도 확인은 보도에 없어, 제3자 확인이 나오는지가 관전 포인트예요.",
+   "punch": "민생 현안이 줄줄이 쌓인 날, 신발 라벨 해명이 먼저인가. 국민이 묻는 건 살림살이인데 청와대는 신발 품번을 읽고 있다.",
+   "opinion": "등산화가 몇 년식인지는 사소해 보여도, 대통령의 말 한마디에 신뢰가 걸려 있다고 봐요. 부동산 등 현안이 오가는 자리에서 나온 일이라 더 눈에 띄고, 신발 라벨 해명이 우선순위가 맞는지 묻게 돼요. 처음부터 근거를 분명히 설명했다면 논란이 덜 커졌을 거라고 생각해요.",
+   "sources": [
+    "파이낸셜뉴스",
+    "오마이뉴스",
+    "헤럴드경제"
+   ],
+   "photo_subject": null,
+   "photo_query": null,
+   "photo": {
+    "path": "photo4.jpg",
+    "credit": "Photo: Mark Oliver Dittrich. Released into public domain on his beh / Public domain",
+    "title": "File:Abandoned Hiking Boots At Milford Track End.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  }
+ ],
+ "reel": {
+  "hook": "대통령 등산화, 라벨까지 깠다",
+  "lines": [
+   {
+    "say": "밑창이 떨어진 대통령 등산화의 출시 시점을 두고 논란이 번졌어요.",
+    "show": {
+     "type": "word",
+     "label": "논란의 시작",
+     "text": "밑창 떨어진\n등산화"
+    }
+   },
+   {
+    "say": "내 눈엔 현안이 많은 날, 왜 신발 해명이 먼저인지 묻고 싶다.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "신발 해명이\n우선인가"
+    }
+   },
+   {
+    "say": "SNS에서는 2018년 출시설이 나왔고, 청와대는 2007년 제품이 맞다고 맞섰어요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "SNS 주장",
+      "2018년 출시설"
+     ],
+     "b": [
+      "청와대",
+      "2007년 제품"
+     ]
+    }
+   },
+   {
+    "say": "청와대는 1일 라벨과 품번을 공개했지만, 제조사 확인은 보도에서 확인되지 않았어요.",
+    "show": {
+     "type": "date",
+     "label": "라벨 공개",
+     "value": "12.1",
+     "sub": "청와대 자료 기준"
+    }
+   },
+   {
+    "say": "이건 내 해석인데, 작은 말도 정확해야 대통령 말에 신뢰가 쌓인다고 본다.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "작은 말도\n신뢰 문제"
+    }
+   }
+  ],
+  "teaser": "신발보다 신뢰가 문제",
+  "yt_title": "이재명 등산화 결국 라벨 공개? 청와대가 신발 해명 나선 이유",
+  "comment": "등산화 해명에 청와대가 직접 나선 것, 여러분은 어떻게 보시나요? 👇"
+ }
+}
