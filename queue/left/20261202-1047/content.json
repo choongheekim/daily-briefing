@@ -1,0 +1,220 @@
+{
+ "date": "2026-12-02",
+ "code": "EUICHONG",
+ "channel": "left",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "정당 · 국민의힘 의총",
+   "title": [
+    "70명 모였다",
+    "20명 남았다"
+   ],
+   "sub": "조작징계 의혹 다룬 의총, 대표 불참 속\n결론 없이 2시간 만에 끝났어요",
+   "sticker": [
+    "불참",
+    "이석",
+    "무결론"
+   ],
+   "sources": [
+    "경인일보",
+    "아이뉴스24",
+    "재경일보"
+   ],
+   "photo_subject": "장동혁",
+   "photo_query": "Jang Dong-hyuk",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: 대한민국 국회 / KOGL Type 1",
+    "title": "File:Special Delegation of South Korea to the United States amd Europe 20250203 ",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "story",
+   "title": "의총에서 벌어진 일",
+   "body": [
+    "1일 오후 4시 30분께 70명 안팎으로 시작한 국민의힘 의총은 예산안 협상 경과보고 직후부터 의원들이 자리를 떠, 오후 6시 20분께 **20여 명**이 남았고 2시간 만에 끝났어요.",
+    "장동혁 대표는 당일 오전 **강릉 산불 현장** 방문 일정을 공지하고 의총에 나오지 않았어요."
+   ],
+   "note": {
+    "label": "원내대표도 이석",
+    "text": "정점식 원내대표는 모두발언만 마친 뒤 여당과의 예산안 협상을 위해 자리를 떴다고 보도됐어요."
+   },
+   "sources": [
+    "경인일보",
+    "아이뉴스24",
+    "재경일보"
+   ],
+   "photo_subject": "국민의힘",
+   "photo_query": "People Power Party headquarters",
+   "photo": {
+    "path": "photo1.jpg",
+    "credit": "Photo: 대한민국 국회 / KOGL Type 1",
+    "title": "File:Special Delegation of South Korea to the United States amd Europe 20250203 ",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "numbers",
+   "title": "숫자로 보는 의총",
+   "items": [
+    {
+     "value": "70명",
+     "label": "의총 시작 때\n참석 의원(안팎)"
+    },
+    {
+     "value": "20명",
+     "label": "오후 6시 20분께\n남은 의원(여명)"
+    },
+    {
+     "value": "2시간",
+     "label": "의총이\n이어진 시간"
+    },
+    {
+     "value": "0명",
+     "label": "참석한\n당 대표"
+    }
+   ],
+   "sources": [
+    "경인일보",
+    "재경일보",
+    "네이트뉴스(연합뉴스)"
+   ],
+   "photo_subject": null,
+   "photo_query": null
+  },
+  {
+   "type": "debate",
+   "title": "친한계 대 당권파",
+   "lead": "의총은 '조작징계' 의혹 진상 규명을 두고 친한계와 당권파가 맞선 자리였어요.",
+   "left": {
+    "label": "친한계·비당권",
+    "points": [
+     "장 대표 사퇴·진상조사위 요구",
+     "의총 재소집 요구"
+    ]
+   },
+   "right": {
+    "label": "당권파",
+    "points": [
+     "의혹 제기를 당내 분란이라고 주장",
+     "공개 자료로는 조작 증거 없다는 입장"
+    ]
+   },
+   "foot": "조경태 의원은 진상조사위를 구성할 자신이 없으면 대표 자리에 있어서는 안 된다며 사퇴를 요구했어요.",
+   "sources": [
+    "경인일보",
+    "서플",
+    "네이트뉴스(연합뉴스)"
+   ],
+   "photo_subject": "조경태",
+   "photo_query": "Cho Kyung-tae",
+   "photo": {
+    "path": "photo3.jpg",
+    "credit": "Photo: 대한민국 국회 / KOGL Type 1",
+    "title": "File:Cho Kyoung-tae 20250203.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "남은 건 대치",
+   "body": [
+    "윤상현 의원은 원내대표가 외부 법조인 5명가량을 추천하고 의총 동의를 거쳐 **독립적 진상조사위원회**를 꾸리자고 제안했어요.",
+    "이만희·이양수 의원 등이 의총 재소집을 요구한 것으로 알려졌고, 장 대표는 기존 징계가 법원에서 무효로 나와도 재징계할 수 있다는 입장이에요."
+   ],
+   "note": {
+    "label": "예산안 협상",
+    "text": "같은 날 여야 원내대표 협상은 핵심 쟁점에서 합의 없이 2일 시한까지 이어가기로 했어요."
+   },
+   "sources": [
+    "재경일보",
+    "디지털타임스",
+    "서플"
+   ],
+   "photo_subject": "윤상현",
+   "photo_query": "Yoon Sang-hyun",
+   "photo": {
+    "path": "photo4.jpg",
+    "credit": "Photo: 대한민국 국회 / KOGL Type 1",
+    "title": "File:Special Delegation of South Korea to the United States amd Europe – Cho Kyo",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "outro",
+   "big": "12.3",
+   "title": "다음에 볼 것\n계엄 2주기 당 대응",
+   "body": "의총 재소집 여부와 진상조사위 구성이 관전 포인트예요. 12월 3일은 계엄 2주기예요.",
+   "punch": "대표는 불참, 의원들은 퇴장. 의혹 규명은 언제쯤 시작될까요.",
+   "opinion": "조작징계 의혹이 제기됐는데 당 대표는 의총에 나오지 않았고, 70명 안팎으로 시작한 자리엔 20여 명만 남았어요. 내 눈엔 의혹 규명 논의가 한 발도 못 나간 걸로 보여요. 이후 어떻게 풀리는지 지켜봐야 한다고 봐요.",
+   "sources": [
+    "경인일보",
+    "아이뉴스24",
+    "재경일보",
+    "서플",
+    "아시아경제"
+   ]
+  }
+ ],
+ "reel": {
+  "hook": "70명 모였는데 20여 명만 남았다",
+  "lines": [
+   {
+    "say": "조작징계 의혹을 다룬 의총에 장동혁 대표가 강릉 산불 현장 방문 일정으로 불참했어요.",
+    "show": {
+     "type": "word",
+     "label": "국민의힘 의총",
+     "text": "대표\n불참"
+    }
+   },
+   {
+    "say": "내 눈엔 계엄 2주기를 앞두고 당 대표가 의혹을 다루는 자리에 나오지 않은 걸로 보여요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "의혹 앞에서\n대표가 빠졌다"
+    }
+   },
+   {
+    "say": "친한계는 사퇴와 진상조사위를 요구했고, 이진숙 의원은 공개 자료로는 조작 확정 증거를 못 봤다고 했어요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "친한계",
+      "사퇴·진상조사"
+     ],
+     "b": [
+      "당권파",
+      "확정 증거 없다"
+     ]
+    }
+   },
+   {
+    "say": "의총은 70명 안팎으로 시작했지만 예산 협상 보고 직후 의원들이 빠져 20여 명만 남았고 2시간 만에 끝났어요.",
+    "show": {
+     "type": "ratio",
+     "label": "끝까지 남은 의원(여명)",
+     "part": 20,
+     "whole": 70
+    }
+   },
+   {
+    "say": "내 눈엔 의총이 비면 진상조사 논의도 더뎌질 것 같아요. 재소집 요구가 나온 만큼 지켜봐야 해요.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "의총은 비고\n논의는 멈췄다"
+    }
+   }
+  ],
+  "teaser": "의혹 규명은 언제쯤",
+  "yt_title": "장동혁 불참, 70명 모인 의총엔 20여 명만 남았다",
+  "comment": "대표 없는 의총, 불참이 불가피했다고 보시나요 아니면 아쉬운 선택이라고 보시나요? 👇"
+ }
+}
