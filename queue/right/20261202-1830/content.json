@@ -1,0 +1,269 @@
+{
+ "date": "2026-12-02",
+ "code": "FUTUREFUND",
+ "channel": "right",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "국회 · 2027년 예산안",
+   "title": [
+    "합의했는데",
+    "100조 논란은 계속?"
+   ],
+   "sub": "여야가 825조 예산에 합의한 날\n미래대응기금 논란은 끝나지 않았어요",
+   "sticker": [
+    "예산",
+    "미래기금",
+    "논란"
+   ],
+   "sources": [
+    "시사저널",
+    "헤럴드경제",
+    "이투데이"
+   ],
+   "photo_subject": "장동혁",
+   "photo_query": "Jang Dong-hyuk",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: ChongDae / CC BY 4.0",
+    "title": "File:2025-03-15 내란수괴 윤석열 파면 촉구 더불어민주당 국회의원 도보행진 002.jpg",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "timeline",
+   "title": "합의까지의 흐름",
+   "items": [
+    {
+     "date": "7월",
+     "text": "정부·여당, 반도체 초과세수 활용 **미래대응기금** 구상 공개"
+    },
+    {
+     "date": "8.21",
+     "text": "정부, 미래대응기금 추진방안 확정"
+    },
+    {
+     "date": "11.8",
+     "text": "장동혁 대표, 이 대통령에 기금 토론 제안하며 전액 삭감 요구"
+    },
+    {
+     "date": "12.2",
+     "text": "여야 원내대표, 825조 예산안 **합의**"
+    },
+    {
+     "date": "12.2",
+     "text": "합의 당일 장 대표, 기금 100조 편성 방식을 비판"
+    },
+    {
+     "date": "12.2",
+     "text": "오후 6시 본회의 처리 예정"
+    }
+   ],
+   "sources": [
+    "뉴시스",
+    "전자신문",
+    "시사저널",
+    "헤럴드경제"
+   ],
+   "photo_subject": "국회의사당 (대한민국)",
+   "photo_query": "National Assembly Proceeding Hall",
+   "photo": {
+    "path": "photo1.jpg",
+    "credit": "Photo: Seoul Institute / CC BY 4.0",
+    "title": "File:Government Complex Seoul Main Building.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "무엇에 합의했나",
+   "body": [
+    "여야는 정부안 820.9조원에서 4.1조원을 늘린 **825조원** 예산안에 2일 합의했어요.",
+    "미래대응기금은 신설하되, 정부가 국회 의결 없이 바꿀 수 있는 지출 범위를 **30%에서 20%로** 줄이기로 했어요. 기금 여유자금으로 국채를 갚을 수 있는 근거도 법에 넣기로 했어요."
+   ],
+   "note": {
+    "label": "참고",
+    "text": "증액 재원은 새 국채 없이 **기금으로 충당**하고, 국고채 순증 발행은 5조원 더 줄이기로 했어요."
+   },
+   "sources": [
+    "이투데이",
+    "헤럴드경제",
+    "시대일보"
+   ],
+   "photo_subject": "국회의사당 (대한민국)",
+   "photo_query": "National Assembly of South Korea"
+  },
+  {
+   "type": "numbers",
+   "title": "숫자로 보는 합의",
+   "items": [
+    {
+     "value": "825조",
+     "label": "합의된\n내년 예산"
+    },
+    {
+     "value": "4.1조",
+     "label": "정부안 대비\n순증액"
+    },
+    {
+     "value": "30→20%",
+     "label": "정부 자체\n변경 한도"
+    },
+    {
+     "value": "100조+",
+     "label": "기금 규모\n(보도 기준)"
+    }
+   ],
+   "sources": [
+    "이투데이",
+    "시대일보",
+    "시사저널"
+   ],
+   "photo_subject": null,
+   "photo_query": null
+  },
+  {
+   "type": "story",
+   "title": "합의 뒤 날 선 비판",
+   "body": [
+    "장동혁 국민의힘 대표는 합의 당일 국회의원회관 토론회 축사에서, 대통령 한 사람이 1년 예산에 100조원을 쓰겠다는 구상이라고 비판했어요(시사저널 보도).",
+    "예산 부처 공무원들은 그동안 무엇을 했느냐고 물었고, 혈세를 아끼려는 노력이 무슨 의미냐는 취지로도 말했어요."
+   ],
+   "note": {
+    "label": "당내 흐름",
+    "text": "장 대표는 11월 8일에도 기금 **전액 삭감**을 요구했다는 보도가 있어요."
+   },
+   "sources": [
+    "시사저널",
+    "로이슈",
+    "전자신문"
+   ],
+   "photo_subject": "장동혁",
+   "photo_query": "Jang Dong-hyuk People Power Party",
+   "photo": {
+    "path": "photo4.jpg",
+    "credit": "Photo: Office of U.S. National Security Advisor / Public domain",
+    "title": "File:John Bolton and Na Kyung-won in Seoul.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "debate",
+   "title": "여야 입장",
+   "lead": "합의는 했지만 미래대응기금의 성격을 보는 시각은 여전히 갈려요.",
+   "left": {
+    "label": "국민의힘",
+    "points": [
+     "대통령 재량 쌈짓돈이라는 비판",
+     "예산 편성 원칙이 무너졌다고 주장"
+    ]
+   },
+   "right": {
+    "label": "더불어민주당",
+    "points": [
+     "초과세수를 쌓아 세수 변동에 대비",
+     "미래 투자에 활용한다는 설명"
+    ]
+   },
+   "foot": "정부·여당은 초과세수를 기금에 쌓아 미래 투자 등에 쓴다는 설명을 내놨어요. 국민의힘은 초과세수는 나랏빚 상환에 써야 한다는 입장이에요.",
+   "sources": [
+    "뉴시스",
+    "경향신문",
+    "한국경제"
+   ],
+   "photo_subject": "이재명",
+   "photo_query": "Lee Jae-myung"
+  },
+  {
+   "type": "outro",
+   "big": "12.2",
+   "title": "다음에 볼 것\n기금 집행 감시",
+   "body": "예산안은 2일 오후 6시 본회의 처리가 예정돼 있어요. 앞으로는 기금이 실제로 어디에 쓰이는지, 국채 상환 규정이 어떻게 적용되는지가 관전 포인트예요.",
+   "punch": "합의문 잉크도 마르기 전에 쌈짓돈 비판이 나왔다. 100조 기금 감시는 이제부터가 진짜다.",
+   "opinion": "예산 합의는 했지만 100조원대 기금을 정부가 운용할 여지는 남았다고 봐요. 한도를 20%로 줄였어도 기금 신설은 유지돼요. 국민 세금이 정치적으로 쓰이지 않도록 국회가 집행 내역을 하나하나 따져야 해요. 합의했다고 감시까지 멈추면 안 돼요.",
+   "sources": [
+    "시사저널",
+    "헤럴드경제",
+    "이투데이",
+    "전자신문",
+    "로이슈"
+   ],
+   "photo": {
+    "path": "photo6.jpg",
+    "credit": "Photo: Koreayouthdraftliberat / CC BY-SA 4.0",
+    "title": "File:Anti-conscription in ROK sticker on the Front of Gwanghwamun 5.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  }
+ ],
+ "reel": {
+  "hook": "합의한 날, 100조 비판이 나왔다",
+  "lines": [
+   {
+    "say": "여야는 2일 정부안보다 4.1조원 늘린 825조원 예산안에 합의했어요.",
+    "show": {
+     "type": "number",
+     "label": "합의된 내년 예산",
+     "value": "825",
+     "unit": "조원"
+    }
+   },
+   {
+    "say": "내 눈엔 합의 당일 100조 비판이 나온 건 기금 논란이 아직 끝나지 않았다는 신호로 보여요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "합의 당일\n비판 이어져"
+    }
+   },
+   {
+    "say": "국민의힘은 대통령 재량 쌈짓돈이라 하고, 정부·여당은 초과세수를 미래 투자에 쓰는 기금이라고 해요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "국민의힘",
+      "대통령 쌈짓돈"
+     ],
+     "b": [
+      "정부·여당",
+      "미래 투자 기금"
+     ]
+    }
+   },
+   {
+    "say": "합의로 정부 자체 변경 한도는 30%에서 20%로 줄고, 국채 상환 근거도 법에 담기로 했어요.",
+    "show": {
+     "type": "steps",
+     "label": "합의 내용",
+     "items": [
+      [
+       "30%",
+       "기존 변경 한도",
+       1
+      ],
+      [
+       "20%",
+       "합의 후 한도",
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "say": "내 눈엔 한도를 10%포인트 줄였어도 100조 규모 기금의 감시는 계속돼야 해요. 집행 내역을 국회가 끝까지 따져야 해요.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "한도는 줄고\n감시는 과제"
+    }
+   }
+  ],
+  "teaser": "한도는 줄었지만 논란은 계속",
+  "yt_title": "장동혁, 예산 합의 날에도 비판… 100조 기금 논란",
+  "comment": "미래대응기금, 필요한 투자일까요 대통령 쌈짓돈일까요? 👇"
+ }
+}
