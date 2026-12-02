@@ -65,7 +65,8 @@ def log(msg):
 
 
 def telegram(msg):
-    tok, chat = os.getenv("TELEGRAM_BOT_TOKEN", ""), os.getenv("TELEGRAM_CHAT_ID", "")
+    tok = os.getenv("UPLOAD_TELEGRAM_BOT_TOKEN") or os.getenv("TELEGRAM_BOT_TOKEN", "")
+    chat = os.getenv("UPLOAD_TELEGRAM_CHAT_ID") or os.getenv("TELEGRAM_CHAT_ID", "")
     if not tok or not chat:
         return
     try:
@@ -91,7 +92,8 @@ def _ensure_pkgs():
 
 def send_short(cid, qdir):
     """PC에서 쇼츠 영상을 만들어 텔레그램으로 보냄(유튜브는 사람이 직접 올림). 실패해도 게시에는 영향 없음."""
-    tok, chat = os.getenv("TELEGRAM_BOT_TOKEN", ""), os.getenv("TELEGRAM_CHAT_ID", "")
+    tok = os.getenv("UPLOAD_TELEGRAM_BOT_TOKEN") or os.getenv("TELEGRAM_BOT_TOKEN", "")
+    chat = os.getenv("UPLOAD_TELEGRAM_CHAT_ID") or os.getenv("TELEGRAM_CHAT_ID", "")
     if not tok or not chat:
         log("텔레그램 설정(config.txt) 없음 → 쇼츠 전송 건너뜀")
         return

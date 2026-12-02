@@ -1,0 +1,190 @@
+{
+ "date": "2026-12-02",
+ "code": "SURION",
+ "channel": "right",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "안보 · 군 장비 사고",
+   "title": [
+    "하늘에서",
+    "떨어진 부품"
+   ],
+   "sub": "비행 중이던 육군 수리온에서 부품이\n경부고속도로로 떨어졌다는 보도예요",
+   "sticker": [
+    "수리온",
+    "낙하",
+    "안전"
+   ],
+   "sources": [
+    "아주경제",
+    "뉴시스"
+   ],
+   "photo_subject": "수리온",
+   "photo_query": "KUH-1 Surion helicopter",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: Korea Aerospace Industries / CC BY 2.0",
+    "title": "File:KUH-1 Surion Prototype Flight Test (13614106523).jpg",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "story",
+   "title": "무슨 일이 있었나",
+   "body": [
+    "2일 오전 9시 30분께 경기 성남시 수정구 경부고속도로 금토분기점 인근 상공을 비행하던 **육군 수리온 헬기**에서 부품이 떨어졌다고 보도됐어요. 낙하 부품은 꼬리 날개 일부인 수평안정판으로, 고속도로 중앙분리대에 떨어졌어요.",
+    "현재까지 인명·시설 피해는 파악되지 않았고, 헬기는 인근 기지에 착륙했어요. 육군은 부품을 수거한 뒤 보유한 수리온 전체의 비행을 중지하고 원인을 조사 중이에요."
+   ],
+   "note": {
+    "label": "확인이 필요한 부분",
+    "text": "부품이 떨어져 나간 정확한 원인과 비행 재개 시점은 아직 나오지 않았어요."
+   },
+   "sources": [
+    "아주경제",
+    "뉴시스"
+   ],
+   "photo_subject": "경부고속도로",
+   "photo_query": "Gyeongbu Expressway",
+   "photo": {
+    "path": "photo1.jpg",
+    "credit": "Photo: LandAndTree / CC0",
+    "title": "File:Gyeongbu Expressway Daejeon IC Tollgate 20240731 (01).jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "timeline",
+   "title": "이어진 장비 사고",
+   "items": [
+    {
+     "date": "2.9",
+     "text": "공격헬기 AH-1S 코브라 **추락**, 코브라 60여 대 비행 중단"
+    },
+    {
+     "date": "2.10",
+     "text": "경남소방본부 수리온 수평 안전판 **탈락**, 예방착륙"
+    },
+    {
+     "date": "2.11",
+     "text": "육군·해병대 수리온 계열 약 200대 비행 **전면 중단**, 특별점검"
+    },
+    {
+     "date": "12.2",
+     "text": "수리온 수평안정판이 경부고속도로에 **낙하**, 육군 수리온 비행 중지"
+    }
+   ],
+   "sources": [
+    "헤럴드경제",
+    "아시아경제",
+    "아주경제"
+   ],
+   "photo_subject": "대한민국 육군",
+   "photo_query": "Republic of Korea Army aviation",
+   "photo": {
+    "path": "photo2.jpg",
+    "credit": "Photo: Korea Aerospace Industries / CC BY 2.0",
+    "title": "File:KUH-1 Surion in Alaska (12201047983).jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "왜 다시 주목받나",
+   "body": [
+    "수리온은 군이 약 200대를 운용하는 **기동헬기** 계열이에요. 올해 2월에는 경남소방본부 수리온의 수평 안전판 탈락을 계기로 육군·해병대 수리온 계열이 전면 비행 중단과 점검을 받았어요.",
+    "이번에 떨어진 부품도 **수평안정판**으로 보도됐어요. 2월 점검 이후 같은 부위 문제가 어떻게 관리돼 왔는지가 **주목점**이에요. 군의 공식 원인 발표는 아직 확인되지 않았어요."
+   ],
+   "note": {
+    "label": "관전 포인트",
+    "text": "낙하 지점이 고속도로 중앙분리대라 안전 점검 결과가 어떻게 나올지 주목돼요."
+   },
+   "sources": [
+    "아시아경제",
+    "아주경제"
+   ],
+   "photo_subject": null,
+   "photo_query": "Korean Air Force helicopter Surion flight",
+   "photo": {
+    "path": "photo3.jpg",
+    "credit": "Photo: Mztourist / CC BY-SA 4.0",
+    "title": "File:KAI KUH-1 front view at Dubai Airshow 2023.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "outro",
+   "big": "원인",
+   "title": "다음에 볼 것\n군 조사 결과",
+   "body": "육군의 부품 탈락 원인 조사 결과와 수리온 비행 재개 시점, 점검·정비 체계 보완 여부가 관전 포인트예요. 공식 발표 전까지는 보도 기준이에요.",
+   "punch": "고속도로 위로 군 헬기 부품이 떨어졌다. 2월에 점검한 부위인데 또 이러면 정비부터 따져 물어야",
+   "opinion": "2월에 수평 안전판 문제로 전면 점검까지 했는데 같은 부위 부품이 또 떨어졌다면 단순 사고로만 보기 어렵다고 봐요. 이번 건이 정비 문제로 드러난다면 관리 책임의 문제예요. 군은 원인과 점검 결과를 투명하게 공개해야 한다고 봐요.",
+   "sources": [
+    "아주경제",
+    "뉴시스",
+    "헤럴드경제"
+   ],
+   "photo": {
+    "path": "photo4.jpg",
+    "credit": "Photo: Mztourist / CC BY-SA 4.0",
+    "title": "File:KAI KUH-1 quarter view at Dubai Airshow 2023.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  }
+ ],
+ "reel": {
+  "hook": "고속도로 위로 헬기 부품이 떨어졌다",
+  "lines": [
+   {
+    "say": "2일 오전 성남 경부고속도로 인근 상공을 날던 육군 수리온에서 수평안정판이 떨어져 중앙분리대에 떨어졌다고 보도됐어요.",
+    "show": {
+     "type": "date",
+     "label": "사고 보도",
+     "value": "12.2",
+     "sub": "성남 금토분기점 인근"
+    }
+   },
+   {
+    "say": "내 눈엔 고속도로 위라 대형 인명사고로 이어질 뻔한 일이라 아찔한데, 묻고 싶다, 정비는 제대로 된 건가?",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "고속도로 위\n아찔한 낙하"
+    }
+   },
+   {
+    "say": "인명·시설 피해는 파악되지 않았고, 육군은 부품을 수거한 뒤 보유한 수리온 전체의 비행을 중지하고 원인을 조사 중이에요.",
+    "show": {
+     "type": "word",
+     "label": "사고 직후 조치",
+     "text": "부품 수거\n비행 중지\n원인 조사"
+    }
+   },
+   {
+    "say": "수리온은 올해 2월 경남소방본부 기체의 수평 안전판 탈락을 계기로 약 200대가 전면 비행 중단과 특별점검을 받았어요.",
+    "show": {
+     "type": "number",
+     "label": "2월 비행 중단 대상 수리온",
+     "value": "200",
+     "unit": "대 안팎"
+    }
+   },
+   {
+    "say": "이건 내 해석인데, 2월 점검 뒤에도 같은 수평안정판이 또 떨어졌다면 기체 문제 이전에 관리 체계 문제라고 본다.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "점검 뒤에도\n또 떨어진 부품"
+    }
+   }
+  ],
+  "teaser": "반복되는 군 장비 관리 구멍",
+  "yt_title": "수리온 부품, 경부고속도로에 낙하? 또 군 장비 사고",
+  "comment": "고속도로 위 군 헬기 부품 낙하, 군 정비 체계 문제라고 보시나요? 👇"
+ }
+}
