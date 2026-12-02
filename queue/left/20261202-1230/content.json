@@ -1,0 +1,254 @@
+{
+ "date": "2026-12-02",
+ "code": "DEEPFAKE",
+ "channel": "left",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "사법 · 6·3 지방선거",
+   "title": [
+    "박완수 캠프",
+    "딥페이크 의혹"
+   ],
+   "sub": "경남지사 선거 딥페이크·관권선거 의혹\n관계자 10명이 재판에 넘겨졌어요",
+   "sticker": [
+    "기소",
+    "10명",
+    "선거법"
+   ],
+   "sources": [
+    "노컷뉴스",
+    "뉴스1",
+    "세계일보"
+   ],
+   "photo_subject": "박완수",
+   "photo_query": "Park Wan-su",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: 경상남도 정책기획관 / KOGL Type 1",
+    "title": "File:Park Wan-su 20241008 (05).jpg",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "timeline",
+   "title": "의혹에서 기소까지",
+   "items": [
+    {
+     "date": "5.28",
+     "text": "JTBC, 캠프 내부 제보자 주장 인용해 딥페이크 영상 의혹 보도"
+    },
+    {
+     "date": "5.29",
+     "text": "경남선관위, 캠프 관계자 등 8~9명 창원지검에 수사 의뢰(매체별 인원 상이)"
+    },
+    {
+     "date": "6.3",
+     "text": "지방선거 치러짐, 박완수 후보 당선"
+    },
+    {
+     "date": "8.28",
+     "text": "관련자 4명 구속영장 청구, 창원지법이 전원 기각"
+    },
+    {
+     "date": "11.27",
+     "text": "경찰, 12명 송치 · 박완수 지사는 증거불충분 불송치"
+    },
+    {
+     "date": "12.1",
+     "text": "창원지방공소청, 10명 공직선거법 위반 혐의로 불구속 **기소**"
+    }
+   ],
+   "sources": [
+    "헤럴드경제",
+    "KNN",
+    "세계일보",
+    "뉴스1"
+   ],
+   "photo_subject": "경상남도청",
+   "photo_query": "Gyeongsangnam-do Provincial Government",
+   "photo": {
+    "path": "photo1.jpg",
+    "credit": "Photo: 대한민국역사박물관 현대사아카이브 / KOGL Type 1",
+    "title": "File:Gyeongsangnam-do Provincial Government in Changwon (20160520).jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "무엇이 문제인가",
+   "body": [
+    "기소된 10명 가운데 9명은 홍보영상 제작 대가로 **금품을 받은 혐의**, 3명은 공무원 신분으로 선거에 관여한 혐의를 받는 것으로 보도됐어요(일부는 중복).",
+    "전·현직 공무원 4명 등이 포함됐어요. 캠프 유사 기관 설치 혐의는 범죄가 성립하지 않는다며 **불기소**됐고, 경찰은 AI 활용은 확인했지만 실제와 구분하기 어려운 수준은 아니라고 봤다고 전해졌어요."
+   ],
+   "note": {
+    "label": "박완수 지사는",
+    "text": "경찰은 증거불충분으로 **불송치**했고 기소 대상에도 포함되지 않았어요."
+   },
+   "sources": [
+    "노컷뉴스",
+    "세계일보",
+    "서울경제"
+   ],
+   "photo_subject": "박완수",
+   "photo_query": "Gyeongnam Governor election",
+   "photo": {
+    "path": "photo2.jpg",
+    "credit": "Photo: 경상남도 우주항공산업과 / KOGL Type 1",
+    "title": "File:Gyeongsangnam-do Governor Park Wan-su Visits the Korea AeroSpace Administra",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "numbers",
+   "title": "숫자로 보는 수사",
+   "items": [
+    {
+     "value": "8~9명",
+     "label": "선관위 수사의뢰\n(5월 29일, 보도별 상이)"
+    },
+    {
+     "value": "4명",
+     "label": "구속영장 청구\n전원 기각"
+    },
+    {
+     "value": "12명",
+     "label": "경찰 송치\n인원"
+    },
+    {
+     "value": "10명",
+     "label": "공소청 기소\n인원"
+    }
+   ],
+   "sources": [
+    "KNN",
+    "세계일보",
+    "뉴스1"
+   ],
+   "photo_subject": null,
+   "photo_query": null
+  },
+  {
+   "type": "debate",
+   "title": "양측 입장",
+   "lead": "의혹은 선거 막판 불거졌고, 양측은 서로 고발하며 맞섰어요.",
+   "left": {
+    "label": "박완수 캠프",
+    "points": [
+     "영상은 유포용이 아니라 시안 검수 과정이라 주장",
+     "제보자·기자를 형사고발"
+    ]
+   },
+   "right": {
+    "label": "김경수 캠프·민주당",
+    "points": [
+     "캠프를 선거법 위반으로 고발",
+     "선관위 대응에 의문 제기"
+    ]
+   },
+   "foot": "박완수 캠프는 선거 당시 의혹을 부인하며 '공작정치' 중단을 요구했어요. 기소된 관계자들의 유무죄는 재판에서 가려져요.",
+   "sources": [
+    "뉴시스",
+    "서울신문",
+    "코리아데일리"
+   ],
+   "photo_subject": "국민의힘",
+   "photo_query": "People Power Party Korea"
+  },
+  {
+   "type": "outro",
+   "big": "재판",
+   "title": "다음에 볼 것\n법정 공방",
+   "body": "기소된 10명의 재판이 시작되면 영상 제작 대가와 공무원 선거 관여 혐의의 유무죄가 가려져요. 박완수 지사 연관성은 기소 대상이 아니에요.",
+   "punch": "공무원까지 선거에 끌어들였다는 혐의가 재판에 넘겨졌다. 지사 본인이 빠졌다고 캠프 책임까지 덮일 수는 없다",
+   "opinion": "선거 영상 제작에 금품이 오가고 공무원이 관여했다는 혐의로 10명이 재판에 넘겨졌어요. 지사 본인은 불송치지만 캠프와 관권 의혹의 책임은 재판에서 끝까지 가려져야 한다고 봐요. 어느 진영이든 선거 의혹에는 같은 잣대가 필요해요.",
+   "sources": [
+    "노컷뉴스",
+    "세계일보",
+    "뉴스1",
+    "KNN"
+   ],
+   "photo": {
+    "path": "photo5.jpg",
+    "credit": "Photo: Seoul Institute / CC BY 4.0",
+    "title": "File:Supreme Court of Korea (2020).jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  }
+ ],
+ "reel": {
+  "hook": "캠프 10명이 법정에 선다",
+  "lines": [
+   {
+    "say": "경남지사 선거 딥페이크 의혹으로 박완수 캠프 관계자 10명이 기소됐다는 보도가 나왔어요.",
+    "show": {
+     "type": "number",
+     "label": "기소된 사람",
+     "value": "10",
+     "unit": "명"
+    }
+   },
+   {
+    "say": "내 눈엔 공무원까지 선거에 관여했다는 혐의가 가볍지 않아 보여요. 이게 우연한 일탈일까요?",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "공무원까지\n선거 관여?"
+    }
+   },
+   {
+    "say": "박완수 캠프는 의혹을 부인했고, 민주당 쪽은 선관위 대응에 의문을 제기했어요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "박완수 캠프",
+      "공작정치 중단하라"
+     ],
+     "b": [
+      "민주당",
+      "선관위 대응 의문"
+     ]
+    }
+   },
+   {
+    "say": "경찰은 12명을 송치했고 공소청은 10명을 기소했으며, 박 지사는 불송치였어요.",
+    "show": {
+     "type": "steps",
+     "label": "수사 흐름",
+     "items": [
+      [
+       "5.29",
+       "선관위 수사의뢰",
+       1
+      ],
+      [
+       "11.27",
+       "12명 송치",
+       1
+      ],
+      [
+       "12.1",
+       "10명 기소",
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "say": "내 눈엔 지사 불송치와 별개로 캠프 책임은 끝까지 따져야 할 사안이에요.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "캠프 책임\n끝까지"
+    }
+   }
+  ],
+  "teaser": "책임은 재판에서 가려진다",
+  "yt_title": "박완수 캠프 10명 기소, 딥페이크·관권선거 결국 재판행",
+  "comment": "지사는 불송치, 캠프는 기소. 선거 책임, 어디까지 물어야 할까요? 👇"
+ }
+}
