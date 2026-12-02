@@ -1,0 +1,220 @@
+{
+ "date": "2026-12-02",
+ "code": "NKCHINA",
+ "channel": "right",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "안보 · 북중 정상회담",
+   "title": [
+    "김정은 방중,",
+    "시진핑의 메시지"
+   ],
+   "sub": "44년 만의 국빈 방중, 북중 관계 강화가\n한미 전작권 논의에 던진 질문",
+   "sticker": [
+    "북중",
+    "정상회담",
+    "안보"
+   ],
+   "sources": [
+    "경향신문",
+    "파이낸셜뉴스",
+    "VOA코리아"
+   ],
+   "photo_subject": "김정은",
+   "photo_query": "Kim Jong-un",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: Original uploader was AcidBomber at en.wikipedia / CC BY 3.0",
+    "title": "File:GreatHall auditorium.jpg",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "story",
+   "title": "44년 만의 국빈 방중",
+   "body": [
+    "김정은 국무위원장은 1일 전용열차로 베이징에 도착해 인민대회당 환영식과 **북중 정상회담**을 가졌어요. 북한 최고지도자의 국빈 방중은 1982년 김일성 주석 이후 44년 만이라고 보도됐어요.",
+    "북한 매체는 두 나라가 '특수하고 공고한 **전략적 관계**'로 발전하기로 했고, 양국이 전략적 소통을 강화해 주권과 안보를 공동 수호하기로 했다고 전했어요."
+   ],
+   "note": {
+    "label": "일정",
+    "text": "방중은 3박 4일 일정으로 알려졌어요. 시진핑 주석의 6월 방북에 대한 답방 성격이라는 분석이 있어요."
+   },
+   "sources": [
+    "경향신문",
+    "파이낸셜뉴스",
+    "스페셜타임스"
+   ],
+   "photo_subject": "시진핑",
+   "photo_query": "Xi Jinping",
+   "photo": {
+    "path": "photo1.jpg",
+    "credit": "Photo: Juan Diego Cano / Public domain",
+    "title": "File:Xi Jinping in Beijing on May 13, 2025 (cropped).jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "시진핑이 보낸 신호",
+   "body": [
+    "보도에 따르면 시진핑 주석은 북한에 대한 중국의 지지가 **변함없다**는 취지로 말했고, 김정은 위원장은 북중 관계 발전을 대외정책의 최우선 전략 과제로 꼽았어요.",
+    "북한 매체 보도에서는 비핵화나 핵보유국 관련 언급이 확인되지 않았어요. 회담 내용의 세부는 **추가 확인**이 필요해요."
+   ],
+   "note": {
+    "label": "보도 기준",
+    "text": "북한 매체와 중국 매체 보도 내용이 달라, 양측 공식 발표를 더 봐야 해요."
+   },
+   "sources": [
+    "한국아이닷컴",
+    "스페셜타임스"
+   ],
+   "photo_subject": "인민대회당",
+   "photo_query": "Great Hall of the People",
+   "photo": {
+    "path": "photo2.jpg",
+    "credit": "Photo: Forezt / CC BY-SA 2.5",
+    "title": "File:Greathallceiling.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "timeline",
+   "title": "이번 주 흐름",
+   "items": [
+    {
+     "date": "11.30",
+     "text": "이재명 정부 첫 재외공관장회의 개막(~12.4)"
+    },
+    {
+     "date": "12.1",
+     "text": "김정은 위원장 베이징 도착, 국빈 환영식·정상회담"
+    },
+    {
+     "date": "12.1",
+     "text": "이 대통령, 재외공관장에 **국익외교 총력** 주문"
+    },
+    {
+     "date": "12.2",
+     "text": "北 매체, 북중 정상회담 내용 보도"
+    },
+    {
+     "date": "12월",
+     "text": "한미 국방장관, 워싱턴서 **전작권 전환** 논의 예정"
+    }
+   ],
+   "sources": [
+    "경향신문",
+    "세계일보",
+    "대전일보"
+   ],
+   "photo_subject": "이재명",
+   "photo_query": "Lee Jae-myung"
+  },
+  {
+   "type": "story",
+   "title": "전작권, 미국의 답",
+   "body": [
+    "미국 전쟁부는 전작권 전환에 대해 한미가 합의한 **조건이 충족**돼야 한다는 입장을 재확인했고, 목표 연도는 제시하지 않았어요(VOA코리아).",
+    "대전일보 등에 따르면 올가을 예정이던 SCM이 내년 초로 미뤄지면서, 한미 국방장관이 12월 워싱턴에서 따로 만나 전작권 전환 등을 논의하기로 했어요."
+   ],
+   "note": {
+    "label": "관전 포인트",
+    "text": "북중 관계 변화가 전작권 전환 논의에 어떤 변수가 될지가 쟁점이에요."
+   },
+   "sources": [
+    "VOA코리아",
+    "대전일보"
+   ],
+   "photo_subject": "국방부 (대한민국)",
+   "photo_query": "Ministry of National Defense Korea",
+   "photo": {
+    "path": "photo4.jpg",
+    "credit": "Photo: U.S. Secretary of Defense / CC BY 2.0",
+    "title": "File:210317-D-BN624-1415 (51046418377).jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "outro",
+   "big": "12월",
+   "title": "다음에 볼 것\n한미 국방장관 회담",
+   "body": "12월 워싱턴에서 한미 국방장관이 **전작권 전환**을 논의할 예정이에요. 내년 초 SCM 개최도 합의된 것으로 보도됐어요.",
+   "punch": "북중은 정상회담으로 관계를 과시하는데, 우리 안보 점검은 충분할까?",
+   "opinion": "김정은 위원장이 시진핑 주석의 지지를 확인하고 돌아오는 시점에 전작권 논의가 이어져요. 한미동맹의 억제력에 빈틈이 생기지 않도록 필요한 건 서두름보다 철저한 점검이라고 봐요. 정부는 북중 관계 변화에 대한 분명한 대응 계획부터 내놓아야 해요.",
+   "sources": [
+    "경향신문",
+    "VOA코리아",
+    "대전일보"
+   ],
+   "photo": {
+    "path": "photo5.jpg",
+    "credit": "Photo: U.S. Navy Petty Officer 1st Class Chad J. McNeeley / Public domain",
+    "title": "File:Defense.gov photo essay 101208-N-0696M-090.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  }
+ ],
+ "reel": {
+  "hook": "김정은 방중, 시진핑의 메시지",
+  "lines": [
+   {
+    "say": "김정은이 44년 만에 국빈 자격으로 중국을 찾아 1일 시진핑과 정상회담을 했어요.",
+    "show": {
+     "type": "number",
+     "label": "북한 지도자 국빈 방중",
+     "value": "44",
+     "unit": "년 만"
+    }
+   },
+   {
+    "say": "내 눈엔 북중이 손잡는 이 장면, 우리 안보에 가볍지 않아 보여요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "북중 관계 강화\n가볍지 않다"
+    }
+   },
+   {
+    "say": "북한 매체는 전략적 관계를 강조했고, 미국은 전작권을 합의 조건 충족 뒤에 논의한다고 했어요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "북한 매체",
+      "특수하고 공고한 관계"
+     ],
+     "b": [
+      "미국 전쟁부",
+      "조건 충족이 먼저"
+     ]
+    }
+   },
+   {
+    "say": "한미 국방장관은 12월 워싱턴에서 전작권 전환 등을 논의할 예정이에요.",
+    "show": {
+     "type": "date",
+     "label": "한미 국방장관 회담",
+     "value": "12월",
+     "sub": "워싱턴"
+    }
+   },
+   {
+    "say": "내 눈엔 북중 변수가 생긴 지금, 전작권 논의는 철저한 점검이 먼저예요.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "변수 생긴 지금\n점검이 먼저"
+    }
+   }
+  ],
+  "teaser": "안보 점검이 먼저다",
+  "yt_title": "김정은 44년 만의 방중, 시진핑 '지지 변함없다'… 우리 안보는?",
+  "comment": "북중 정상회담 속 전작권 논의, 여러분은 어떻게 보시나요? 👇"
+ }
+}
