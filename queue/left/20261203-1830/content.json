@@ -1,0 +1,231 @@
+{
+ "date": "2026-12-03",
+ "code": "PRAYER",
+ "channel": "left",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "정치 · 12·3 계엄 2주기",
+   "title": [
+    "계엄 2년,",
+    "사과 대신 기도문"
+   ],
+   "sub": "윤석열·김건희 부부가 옥중 기도문을\n공개했어요. 계엄 사과 언급은 보도에 없어요",
+   "sticker": [
+    "옥중",
+    "기도문",
+    "반성?"
+   ],
+   "sources": [
+    "한국경제",
+    "위키트리",
+    "오마이뉴스"
+   ],
+   "photo_subject": "윤석열",
+   "photo_query": "Yoon Suk Yeol",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: National Assembly (South Korea) / KOGL Type 1",
+    "title": "File:20241214 ROK NA Speaker Woo Won Shik signing the resolution to impeach Pres",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "story",
+   "title": "기도문엔 뭐라고",
+   "body": [
+    "12·3 비상계엄 2주기인 3일, 윤석열 전 대통령과 김건희 씨의 **옥중 기도문**이 변호인단을 통해 공개됐어요.",
+    "보도에 따르면 윤 전 대통령은 대적하는 세력 때문에 나라의 근본이 흔들렸다는 취지로 쓰고, 회개와 영적 각성을 강조했어요.",
+    "김 씨는 자신들의 고난보다 나라와 국민의 아픔이 더 크지 않기를 바란다는 취지로 적었어요."
+   ],
+   "note": {
+    "label": "눈에 띄는 점",
+    "text": "기도문은 서초구 교회의 구국기도회에 전달됐고, 계엄 자체에 대한 **사과**는 보도에서 확인되지 않아요."
+   },
+   "sources": [
+    "한국경제",
+    "위키트리",
+    "네이트뉴스"
+   ],
+   "photo_subject": "서울구치소",
+   "photo_query": "Seoul Detention Center"
+  },
+  {
+   "type": "numbers",
+   "title": "숫자로 보는 하루",
+   "items": [
+    {
+     "value": "2년",
+     "label": "12·3 비상계엄\n이후 흐른 시간"
+    },
+    {
+     "value": "5년",
+     "label": "김건희 매관매직\n징역형 확정"
+    },
+    {
+     "value": "9년",
+     "label": "김건희 총 확정\n형량"
+    },
+    {
+     "value": "10년",
+     "label": "황교안 내란선동\n특검 구형"
+    }
+   ],
+   "sources": [
+    "오마이뉴스",
+    "서울신문",
+    "주간경향"
+   ],
+   "photo_subject": "대한민국 대법원",
+   "photo_query": "Supreme Court of Korea"
+  },
+  {
+   "type": "timeline",
+   "title": "계엄 2주기의 3일",
+   "items": [
+    {
+     "date": "2024.12.3",
+     "text": "윤석열 전 대통령, **비상계엄** 선포"
+    },
+    {
+     "date": "11.26",
+     "text": "민주당 원내대표, 국민의힘에 내란 인정·사과 요구"
+    },
+    {
+     "date": "11.27",
+     "text": "내란특검, 황교안 씨에 징역 10년 구형"
+    },
+    {
+     "date": "12.3",
+     "text": "윤석열·김건희 부부 **옥중 기도문** 공개"
+    },
+    {
+     "date": "12.3",
+     "text": "기도문, 서초구 교회 구국기도회에 전달"
+    },
+    {
+     "date": "12.3",
+     "text": "대법원, 김건희 씨 매관매직 징역 5년 확정"
+    }
+   ],
+   "sources": [
+    "프레시안",
+    "주간경향",
+    "서울신문"
+   ],
+   "photo_subject": "대한민국 국회",
+   "photo_query": "National Assembly Proceeding Hall",
+   "photo": {
+    "path": "photo3.jpg",
+    "credit": "Photo: clumsyforeigner / CC BY-SA 4.0",
+    "title": "File:National Assembly Building of the Republic of Korea.png",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "debate",
+   "title": "엇갈린 2주기",
+   "lead": "계엄 2주기를 앞두고 정치권은 **사과와 청산**을 두고 공방을 이어갔어요.",
+   "left": {
+    "label": "국민의힘",
+    "points": [
+     "‘내란몰이 종결’을 주장",
+     "청산 프레임에 반발"
+    ]
+   },
+   "right": {
+    "label": "더불어민주당",
+    "points": [
+     "한병도 원내대표, 내란 인정 요구",
+     "국민의힘에 공식 사과 요구"
+    ]
+   },
+   "foot": "국민의힘 내부에서도 계엄 사과 문제를 두고 의견이 갈렸다는 보도가 있어요.",
+   "sources": [
+    "프레시안",
+    "경인일보",
+    "위키트리"
+   ],
+   "photo_subject": "국민의힘",
+   "photo_query": "People Power Party Korea",
+   "photo": {
+    "path": "photo4.jpg",
+    "credit": "Photo: William Gallo / VOA / Public domain",
+    "title": "File:Kim Sang-wook enters National Assembly for Yoon impeachment vote.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "outro",
+   "big": "12.3",
+   "title": "다음에 볼 것\n내란 책임 재판",
+   "body": "내란 관련 재판과 특검 수사는 계속돼요. 황교안 씨 선고는 2027년 1월 28일로 예정돼 있고, 국민의힘이 사과 요구에 어떻게 답하는지도 관전 포인트예요.",
+   "punch": "계엄 2년, 돌아온 건 사과가 아니라 기도문이에요. 그 ‘대적 세력’은 누구를 뜻하는 걸까요?",
+   "opinion": "국민이 맨몸으로 막아낸 계엄이라고 저는 봅니다. 2년이 지나 나온 메시지에서 계엄 사과가 보이지 않는다면, 책임을 아직 인정하지 않는다는 뜻으로 읽힐 수밖에 없어요. 내란 청산은 끝까지 가야 한다고 생각해요.",
+   "sources": [
+    "한국경제",
+    "위키트리",
+    "서울신문",
+    "오마이뉴스"
+   ]
+  }
+ ],
+ "reel": {
+  "hook": "계엄 2년, 사과 대신 기도?",
+  "lines": [
+   {
+    "say": "계엄 2주기인 오늘, 윤석열·김건희 부부의 옥중 기도문이 공개됐어요.",
+    "show": {
+     "type": "word",
+     "label": "3일 공개",
+     "text": "옥중\n기도문"
+    }
+   },
+   {
+    "say": "내 눈엔 계엄 2년에 나온 메시지에 사과 언급이 안 보인다는 게 먼저 눈에 들어와요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "사과 대신\n기도문"
+    }
+   },
+   {
+    "say": "기도문은 대적 세력 때문에 나라가 흔들렸다는 취지인데, 민주당은 국민의힘에 내란 인정과 사과를 요구했어요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "기도문",
+      "대적 세력 탓"
+     ],
+     "b": [
+      "민주당",
+      "내란 인정·사과"
+     ]
+    }
+   },
+   {
+    "say": "같은 날 대법원은 김건희 씨 매관매직 징역 5년을 확정했고, 앞서 확정된 도이치모터스 4년과 합쳐 총 형량은 9년이에요.",
+    "show": {
+     "type": "number",
+     "label": "김건희 총 확정 형량",
+     "value": "9",
+     "unit": "년"
+    }
+   },
+   {
+    "say": "묻고 싶어요. 계엄 2년이 지나도 사과가 보이지 않는다면, 이 책임은 누가 묻나요?",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "끝까지\n책임 물어야"
+    }
+   }
+  ],
+  "teaser": "사과 언급은 없었다",
+  "yt_title": "윤석열 부부 옥중 기도문, 계엄 2년에 사과는 어디 갔나?",
+  "comment": "계엄 2년, 사과 없는 기도문. 여러분은 어떻게 보시나요? 👇"
+ }
+}
