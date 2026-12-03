@@ -1,0 +1,228 @@
+{
+ "date": "2026-12-04",
+ "code": "OPCON",
+ "channel": "right",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "안보 · 전작권",
+   "title": [
+    "연합사 해체설",
+    "청와대는 오보라 해요"
+   ],
+   "sub": "전작권 전환 뒤 지휘체계를 두고 논란이 커졌어요\n청와대 설명을 정리했어요",
+   "sticker": [
+    "전작권",
+    "연합사",
+    "안보"
+   ],
+   "sources": [
+    "헤럴드경제",
+    "파이낸셜뉴스"
+   ],
+   "photo_subject": "한미연합군사령부",
+   "photo_query": "Combined Forces Command Korea",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: Photo by SFC Horacio Lozano / CC BY 2.0",
+    "title": "File:Secretary of State visits CFC’s White House.jpg",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "story",
+   "title": "무슨 일이에요?",
+   "body": [
+    "전작권 전환 뒤 한미 연합사를 해체하거나 병렬형 지휘체계로 바꿀 수 있다는 보도가 나오며 논란이 커졌어요.",
+    "청와대 고위 관계자는 3일 전환이 **거의 마지막 단계**이고 시기는 1~3년 정도의 문제라고 밝혔어요. 연합사 해체설은 **완전한 오보**라고 했어요."
+   ],
+   "note": {
+    "label": "청와대 설명 기준",
+    "text": "전환 뒤 연합 지휘체계는 한미가 협의 중인 사안이라는 게 청와대 설명이며, 확정된 방안은 아직 공개되지 않았어요."
+   },
+   "sources": [
+    "헤럴드경제",
+    "파이낸셜뉴스",
+    "서울신문"
+   ],
+   "photo_subject": "청와대",
+   "photo_query": "Cheong Wa Dae",
+   "photo": {
+    "path": "photo1.jpg",
+    "credit": "Photo: Paul Morse / Public domain",
+    "title": "File:George W. Bush and Kim Dae-Jung.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "전환 조건은 뭐예요?",
+   "body": [
+    "한미가 합의한 전환 조건은 한국군의 **연합방위 주도 능력**, 북한 핵·미사일 대응 능력, 안정적 전환에 맞는 안보 환경, 이렇게 3가지예요.",
+    "브런슨 주한미군사령관은 10월 CSIS 대담에서 조건에 기초한 전환을 지지하며 시간도 하나의 조건이라고 말한 것으로 보도됐어요."
+   ],
+   "note": {
+    "label": "국방부 장관 발언",
+    "text": "강신철 국방부 장관은 11월 12일 3대 조건이 충족됐다고 판단하며 평가를 계속해 조건이 충족될 때 전환해야 한다고 밝혔다고 보도됐어요."
+   },
+   "sources": [
+    "뉴데일리",
+    "이투데이",
+    "세계일보"
+   ],
+   "photo_subject": "국방부",
+   "photo_query": "Ministry of National Defense Korea",
+   "photo": {
+    "path": "photo2.jpg",
+    "credit": "Photo: Erin A. Kirk-Cuomo / Public domain",
+    "title": "File:Secretary of Defense Chuck Hagel, right, and Chairman of the Joint Chiefs o",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "numbers",
+   "title": "숫자로 보는 전작권",
+   "items": [
+    {
+     "value": "1~3년",
+     "label": "청와대가 밝힌\n전환 시기 전망"
+    },
+    {
+     "value": "20여년",
+     "label": "청와대가\n말한 준비 기간"
+    },
+    {
+     "value": "3가지",
+     "label": "한미 합의\n전환 조건"
+    },
+    {
+     "value": "12월 3일",
+     "label": "청와대\n해명 일자"
+    }
+   ],
+   "sources": [
+    "헤럴드경제",
+    "뉴스핌",
+    "뉴데일리"
+   ],
+   "photo_subject": null,
+   "photo_query": null
+  },
+  {
+   "type": "debate",
+   "title": "정부 vs 우려",
+   "lead": "전작권 전환 속도와 연합 지휘체계를 두고 시각이 갈려요.",
+   "left": {
+    "label": "정부·청와대",
+    "points": [
+     "20여 년 준비, 마지막 단계",
+     "연합 지휘체계 한미 협의 중"
+    ]
+   },
+   "right": {
+    "label": "신중론",
+    "points": [
+     "조건 충족이 먼저라는 입장",
+     "연합사 개편 시 안보 공백 우려"
+    ]
+   },
+   "foot": "청와대는 한미 공조와 연합전력, 억지력을 약화시키지 않고 오히려 강화하는 방향으로 논의한다고 밝혔어요.",
+   "sources": [
+    "이투데이",
+    "데일리안",
+    "디지털타임스"
+   ],
+   "photo_subject": "브런슨",
+   "photo_query": "Xavier Brunson",
+   "photo": {
+    "path": "photo4.jpg",
+    "credit": "Photo: U.S. Forces Korea / Public domain",
+    "title": "File:GEN Xavier T. Brunson (1).jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "outro",
+   "big": "1~3년",
+   "title": "다음에 볼 것\n연합 지휘체계 협의",
+   "body": "청와대는 전환 뒤 연합 지휘체계를 한미가 협의 중이라고 밝혔어요. **조건 충족 여부**와 지휘체계 구체안이 핵심 관전 포인트예요.",
+   "punch": "일정이 먼저냐 조건이 먼저냐, 지휘체계 구체안은 국민 앞에 분명히 공개돼야 한다.",
+   "opinion": "청와대는 해체설을 오보라고 했지만 병렬형 구조 검토 보도는 이어지고 있어요. 조건이 충족됐는지는 정부 판단만이 아니라 한미 합의 기준으로 투명하게 따져야 한다고 봐요. 지휘체계 구체안이 정해지면 정부가 국민에게 분명히 설명하길 바라요.",
+   "sources": [
+    "헤럴드경제",
+    "파이낸셜뉴스",
+    "서울신문",
+    "이투데이",
+    "세계일보"
+   ],
+   "photo_subject": null,
+   "photo_query": null,
+   "photo": {
+    "path": "photo5.jpg",
+    "credit": "Photo: Staff Sgt. Ian Vega-Cerezo, U.S. Forces Korea / Public domain",
+    "title": "File:2024 UNC, CFC, USFK Change of Command 241220-A-CP971-2053.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  }
+ ],
+ "reel": {
+  "hook": "연합사 해체설, 진짜일까?",
+  "lines": [
+   {
+    "say": "전작권 전환 뒤 연합사를 해체할 수 있다는 보도가 나왔고, 청와대는 완전한 오보라고 했어요.",
+    "show": {
+     "type": "word",
+     "label": "청와대 해명",
+     "text": "연합사 해체\n오보"
+    }
+   },
+   {
+    "say": "해체설은 부인됐지만 지휘체계가 어떻게 바뀌는지는 내 눈엔 아직 불투명해 보여요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "해체설은 부인\n구체안은 미공개"
+    }
+   },
+   {
+    "say": "청와대는 마지막 단계라며 1~3년 문제라고 했고, 신중론은 조건 충족이 먼저라는 입장이에요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "청와대",
+      "마지막 단계"
+     ],
+     "b": [
+      "신중론",
+      "조건 먼저"
+     ]
+    }
+   },
+   {
+    "say": "한미가 합의한 전환 조건은 군사 능력, 북핵 대응 능력, 안보 환경 3가지예요.",
+    "show": {
+     "type": "number",
+     "label": "한미 합의 전환 조건",
+     "value": "3",
+     "unit": "가지"
+    }
+   },
+   {
+    "say": "내 눈엔 조건보다 일정이 앞서 보이면 불안이 커질 수 있어서, 구체안 공개가 필요해 보여요.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "일정보다\n구체안 공개가 먼저"
+    }
+   }
+  ],
+  "teaser": "해체설은 오보, 구체안은?",
+  "yt_title": "전작권 1~3년? 연합사 해체설에 청와대 '완전한 오보'",
+  "comment": "전작권 1~3년 전환 전망, 여러분은 어떻게 보시나요? 👇"
+ }
+}
