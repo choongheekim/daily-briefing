@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-03",
+ "code": "JUN12",
+ "channel": "right",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "정치 · 12·3 국민주권의 날",
+   "title": [
+    "국민주권의 날",
+    "첫 기념식 논란"
+   ],
+   "sub": "대통령령으로 정해진 기념일\n첫 기념식에 국민의힘 지도부는 불참해요",
+   "sticker": [
+    "기념일",
+    "불참",
+    "예산"
+   ],
+   "sources": [
+    "아주뉴스",
+    "네이트뉴스",
+    "문화일보"
+   ],
+   "photo_subject": "이재명",
+   "photo_query": "Lee Jae-myung",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: Republic of Korea / CC BY-SA 4.0",
+    "title": "File:President Lee heads to Europe for G7 summit - 55323006917.jpg",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "story",
+   "title": "기념일은 어떻게?",
+   "body": [
+    "정부는 지난달 24일 국무회의에서 관련 규정을 고쳐 매년 **12월 3일**을 '국민주권의 날'로 정했어요. 공휴일은 아니에요.",
+    "첫 기념식은 3일 오후 5시부터 9시까지 국회 중앙잔디광장에서 열려요. 대통령 직속 **빛의위원회**, 국회, 시민추진위원회가 함께 주최해요."
+   ],
+   "note": {
+    "label": "참석",
+    "text": "민주당은 참석할 예정이고, 국민의힘 지도부는 불참한다고 알려졌어요."
+   },
+   "sources": [
+    "아주뉴스",
+    "네이트뉴스",
+    "YTN"
+   ],
+   "photo_subject": "국회의사당 (대한민국)",
+   "photo_query": "National Assembly Proceeding Hall",
+   "photo": {
+    "path": "photo1.jpg",
+    "credit": "Photo: Republic of Korea / CC BY-SA 4.0",
+    "title": "File:President Lee heads to Europe for G7 summit - 55323006922.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "numbers",
+   "title": "숫자로 보는 예산",
+   "items": [
+    {
+     "value": "10.8억",
+     "label": "내년 기념식\n빛의위원회 예산"
+    },
+    {
+     "value": "4.4억",
+     "label": "무대·음향·LED\n설치비 몫"
+    },
+    {
+     "value": "4.5억",
+     "label": "국회 운영위가\n배정 의결한 금액"
+    },
+    {
+     "value": "48.5억",
+     "label": "나경원 의원 지적\n올해 예비비 투입액"
+    }
+   ],
+   "sources": [
+    "네이트뉴스",
+    "문화일보",
+    "매일신문"
+   ],
+   "photo_subject": null,
+   "photo_query": null
+  },
+  {
+   "type": "debate",
+   "title": "여야는 어떻게 보나",
+   "lead": "국민의힘은 절차와 예산을, 민주당은 계엄 사죄 문제를 앞세웠어요.",
+   "left": {
+    "label": "국민의힘",
+    "points": [
+     "국회 심의 없이 대통령령으로 만든 기념일",
+     "혈세로 정권 기념사업, 철회하라"
+    ]
+   },
+   "right": {
+    "label": "더불어민주당",
+    "points": [
+     "지도부는 불법 계엄에 사죄하라",
+     "기념식 불참은 민주주의 모독"
+    ]
+   },
+   "foot": "원외당협위원장 73명은 지정 철회를 요구했어요. 예산 액수는 보도마다 달라 추가 확인이 필요해요.",
+   "sources": [
+    "뉴스웍스",
+    "아주뉴스",
+    "독립신문",
+    "이투데이"
+   ],
+   "photo_subject": "장동혁",
+   "photo_query": "Jang Dong-hyuk",
+   "photo": {
+    "path": "photo3.jpg",
+    "credit": "Photo: 고려 / CC BY 4.0",
+    "title": "File:People Power Party's badge.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "장동혁의 공세",
+   "body": [
+    "장동혁 대표는 3일 천안 현장 최고위에서 이 대통령과 민주당의 시계가 **2024년 12월 3일**에 멈춰 있다는 취지로 비판했어요.",
+    "여권이 내란몰이와 이른바 '이재명 탈옥'에만 힘을 쏟는다고 주장하며 **대통령 재판 재개**와 대법원장 탄핵 중단을 요구했어요. 이는 야당 대표의 주장이에요."
+   ],
+   "note": null,
+   "sources": [
+    "이투데이",
+    "아시아투데이",
+    "파이낸셜뉴스"
+   ],
+   "photo_subject": "장동혁",
+   "photo_query": "Jang Dong-hyuk",
+   "photo": {
+    "path": "photo4.jpg",
+    "credit": "Photo: 고려 / CC BY 4.0",
+    "title": "File:People Power Party's Spokesperson Lim Seung-ho in Yongsan District.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "outro",
+   "big": "12.3",
+   "title": "다음에 볼 것\n기념식 이후 공방",
+   "body": "기념식은 오늘 오후 5시부터 9시까지 이어져요. 국회 예산 심사에서 기념식 비용과 빛의위원회 예산이 쟁점이 될 전망이에요.",
+   "punch": "기념식 하나에 10억대 세금이 든다는데, 민생은 언제 챙기나? 주권자인 국민이 묻는다.",
+   "opinion": "계엄은 분명 잘못이고 국민이 지켜낸 역사예요. 그러나 야당과 합의 없이 대통령령으로 기념일을 만들고 수억 원의 세금을 쓰는 건 '국민주권'이 아니라 '정권 홍보'로 보여요. 기념할 거면 국민 모두가 동의하는 방식으로 했어야 하고, 예산 내역부터 투명하게 공개해야 해요.",
+   "sources": [
+    "아주뉴스",
+    "네이트뉴스",
+    "문화일보",
+    "이투데이",
+    "독립신문",
+    "뉴스웍스"
+   ],
+   "photo": {
+    "path": "photo5.jpg",
+    "credit": "Photo: KOREA.NET / CC BY-SA 2.0",
+    "title": "President Lee leaves for Canada for G7 (President Lee Jae-myung will attend the ",
+    "mode": "color",
+    "cy": 0.4
+   }
+  }
+ ],
+ "reel": {
+  "hook": "기념식 하나에 10억, 맞나요?",
+  "lines": [
+   {
+    "say": "정부가 12월 3일을 국민주권의 날로 정했고, 오늘 국회에서 첫 기념식이 열려요.",
+    "show": {
+     "type": "date",
+     "label": "첫 기념식",
+     "value": "12.3",
+     "sub": "국회 중앙잔디광장"
+    }
+   },
+   {
+    "say": "내 눈엔 국민 전체의 기념일이라기엔 야당 없이 만든 정권 행사로 보여요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "야당 없는\n정권 행사?"
+    }
+   },
+   {
+    "say": "국민의힘은 절차와 혈세를 문제 삼았고, 민주당은 불법 계엄 사죄가 먼저라고 해요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "국민의힘",
+      "절차·혈세 문제"
+     ],
+     "b": [
+      "민주당",
+      "계엄 사죄 먼저"
+     ]
+    }
+   },
+   {
+    "say": "내년 기념식 예산은 10억 8천만 원이고, 이 중 4억 4천만 원이 무대·장비 설치비로 잡혔어요.",
+    "show": {
+     "type": "number",
+     "label": "내년 기념식 예산",
+     "value": "10.8",
+     "unit": "억원"
+    }
+   },
+   {
+    "say": "내 눈엔 의문이에요. 세금이 드는 기념식, 지금 우선순위가 맞나요?",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "우선순위\n맞나?"
+    }
+   }
+  ],
+  "teaser": "국민 동의는 충분했을까",
+  "yt_title": "국민주권의 날 첫 기념식… 예산 10억, 국민 동의는?",
+  "comment": "대통령령으로 만든 기념일과 세금 투입, 여러분은 어떻게 보시나요? 👇"
+ }
+}
