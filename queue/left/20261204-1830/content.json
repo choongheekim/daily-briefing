@@ -1,0 +1,257 @@
+{
+ "date": "2026-12-04",
+ "code": "DRONE",
+ "channel": "left",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "사법 · 평양 무인기 2심",
+   "title": [
+    "윤석열 7년",
+    "감형 이유"
+   ],
+   "sub": "평양 무인기 일반이적 2심 징역 23년\n1심 30년에서 줄어든 이유를 정리했어요",
+   "sticker": [
+    "감형",
+    "23년",
+    "2심"
+   ],
+   "sources": [
+    "세계일보",
+    "천지일보",
+    "주간한국"
+   ],
+   "photo_subject": "윤석열",
+   "photo_query": "Yoon Suk Yeol",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: U.S. Secretary of Defense / Public domain",
+    "title": "File:Kim Yong-hyun ( 김용현 ) Defense Minister of South Korea at the Korean War Vet",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "timeline",
+   "title": "1심에서 2심까지",
+   "items": [
+    {
+     "date": "6.12",
+     "text": "서울중앙지법, 윤석열·김용현에 각 **징역 30년** 선고(1심)"
+    },
+    {
+     "date": "6.12",
+     "text": "여인형 징역 15년, 김용대 징역 3년·집행유예 5년"
+    },
+    {
+     "date": "10.16",
+     "text": "특검, 항소심 결심에서 1심과 같은 **징역 30년** 구형"
+    },
+    {
+     "date": "12.4",
+     "text": "서울고법 형사1부, 윤석열·김용현 **징역 23년** 선고"
+    },
+    {
+     "date": "12.4",
+     "text": "여인형 징역 10년, 김용대 징역 2년 6개월·집행유예 4년"
+    }
+   ],
+   "sources": [
+    "뉴시스",
+    "경향신문",
+    "세계일보"
+   ],
+   "photo_subject": "서울고등법원",
+   "photo_query": "Seoul High Court"
+  },
+  {
+   "type": "story",
+   "title": "왜 줄었나",
+   "body": [
+    "재판부는 일반이적과 직권남용을 1심처럼 따로 보지 않고 **상상적 경합**으로 판단했어요. 그래서 처단형의 범위가 달라졌다고 보도됐어요.",
+    "윤 전 대통령이 별도 사건에서 징역 7년을 확정받은 점도 양형에 고려된 것으로 알려졌어요."
+   ],
+   "note": {
+    "label": "유죄는 유지",
+    "text": "일반이적 혐의 **유죄 판단**은 2심에서도 유지됐어요."
+   },
+   "sources": [
+    "천지일보",
+    "세계일보",
+    "헤럴드경제"
+   ],
+   "photo_subject": "서울고등법원",
+   "photo_query": "Seoul High Court",
+   "photo": {
+    "path": "photo2.jpg",
+    "credit": "Photo: U.S. Secretary of Defense / Public domain",
+    "title": "File:Kim Yong-hyun ( 김용현 ) Defense Minister of South Korea touches the Korean Wa",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "무엇을 달리 봤나",
+   "body": [
+    "재판부는 위험이 생겼다는 사정만으로 **군사상 이익이 현실적으로 침해**됐다고 보면 일반이적죄 범위가 지나치게 넓어질 수 있다고 봤어요.",
+    "무인기 비행경로·발사 위치 관련 군사기밀 누설의 고의는 충분히 입증되지 않았다고 판단했어요."
+   ],
+   "note": {
+    "label": "계엄 불법성",
+    "text": "계엄 선포의 불법성은 **내란 재판**에서 평가할 사안이라며 이 사건 양형에는 반영하기 어렵다고 설명했어요."
+   },
+   "sources": [
+    "헤럴드경제",
+    "이투데이",
+    "법률방송뉴스"
+   ],
+   "photo_subject": "김용현 (1959년)",
+   "photo_query": "Kim Yong-hyun",
+   "photo": {
+    "path": "photo3.jpg",
+    "credit": "Photo: U.S. Secretary of Defense / Public domain",
+    "title": "File:United States Secretary of Defense Lloyd Austin and South Korea Defense Min",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "numbers",
+   "title": "숫자로 보는 2심",
+   "items": [
+    {
+     "value": "30→23년",
+     "label": "윤석열 형량\n1심 대비"
+    },
+    {
+     "value": "7년",
+     "label": "줄어든\n형량"
+    },
+    {
+     "value": "10년",
+     "label": "여인형\n2심 형량"
+    },
+    {
+     "value": "2년6개월",
+     "label": "김용대\n집행유예 4년"
+    }
+   ],
+   "sources": [
+    "세계일보",
+    "주간한국",
+    "천지일보"
+   ],
+   "photo_subject": null,
+   "photo_query": null
+  },
+  {
+   "type": "debate",
+   "title": "감형을 둘러싼 쟁점",
+   "lead": "2심은 유죄를 유지하면서도 형량을 낮췄고, 상고 여부는 아직 확인되지 않았어요.",
+   "left": {
+    "label": "윤석열 측",
+    "points": [
+     "작전 지시·승인 사실 부인",
+     "계엄과의 연관성 부인"
+    ]
+   },
+   "right": {
+    "label": "특검",
+    "points": [
+     "항소심에서도 징역 30년 구형",
+     "계엄 명분용 북한 도발 유도 의혹"
+    ]
+   },
+   "foot": "2심 선고 뒤 정당별 공식 반응은 아직 확인되지 않았어요.",
+   "sources": [
+    "천지일보",
+    "경향신문",
+    "쿠키뉴스"
+   ],
+   "photo_subject": "대한민국 대법원",
+   "photo_query": "Supreme Court of Korea"
+  },
+  {
+   "type": "outro",
+   "big": "상고",
+   "title": "다음에 볼 것\n대법원 판단",
+   "body": "2심 판결은 아직 확정되지 않았어요. 상고 여부와, 대법원이 상상적 경합과 군사상 이익 침해 판단을 어떻게 볼지가 관전 포인트예요.",
+   "punch": "외환죄 유죄인데 7년이 깎였다. 국가를 위기로 몰아넣은 죄 앞에서 '깎아주기'가 어울리나?",
+   "opinion": "계엄 명분을 만들려 북한 도발을 유도했다는 혐의로 유죄가 나왔는데, 형량 7년 감형은 국민 눈높이와 거리가 있어 보여요. 내란 청산은 유죄 선언으로 끝나지 않아요. 법리 논쟁 뒤에 책임이 흐려지지 않도록 대법원이 엄정한 기준을 세워야 해요.",
+   "sources": [
+    "세계일보",
+    "천지일보",
+    "헤럴드경제",
+    "이투데이",
+    "쿠키뉴스"
+   ]
+  }
+ ],
+ "reel": {
+  "hook": "외환죄 유죄인데 7년 깎였다",
+  "lines": [
+   {
+    "say": "서울고법은 4일 평양 무인기 사건 2심에서 윤석열 전 대통령에게 징역 23년을 선고했어요.",
+    "show": {
+     "type": "number",
+     "label": "윤석열 2심 형량",
+     "value": "23",
+     "unit": "년"
+    }
+   },
+   {
+    "say": "내 눈엔 유죄인데도 형량이 줄었다는 게 쉽게 납득되지 않아요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "유죄인데\n7년 감형?"
+    }
+   },
+   {
+    "say": "1심은 징역 30년이었고, 2심은 일반이적과 직권남용을 상상적 경합으로 봤다고 보도됐어요.",
+    "show": {
+     "type": "steps",
+     "label": "형량 변화",
+     "items": [
+      [
+       "6.12",
+       "1심 30년",
+       1
+      ],
+      [
+       "12.4",
+       "2심 23년",
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "say": "재판부는 위험 발생만으로 군사상 이익 침해를 보긴 어렵다고 했고, 윤 측은 작전 지시·승인을 부인해 왔어요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "재판부",
+      "위험만으론 침해 단정 어려워"
+     ],
+     "b": [
+      "윤석열 측",
+      "지시·승인 부인"
+     ]
+    }
+   },
+   {
+    "say": "이건 해석인데, 계엄 불법성을 내란 재판으로 넘긴 만큼 대법원이 책임을 어떻게 묻는지가 핵심이에요.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "대법원이\n책임 기준 세워야"
+    }
+   }
+  ],
+  "teaser": "유죄여도 형량은 줄었다",
+  "yt_title": "윤석열 평양 무인기 2심 7년 감형, 이게 맞나?",
+  "comment": "유죄 유지에도 7년 감형, 여러분은 납득되시나요? 👇"
+ }
+}
