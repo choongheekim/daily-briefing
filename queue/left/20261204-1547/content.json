@@ -1,0 +1,243 @@
+{
+ "date": "2026-12-04",
+ "code": "KGHSPECIAL",
+ "channel": "left",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "사법 · 종합특검",
+   "title": [
+    "김건희·한학자",
+    "징역 2년 구형"
+   ],
+   "sub": "통일교 집단 입당 의혹 재판에서\n특검이 두 사람에게 같은 형량을 요청했어요",
+   "sticker": [
+    "구형",
+    "통일교",
+    "특검"
+   ],
+   "sources": [
+    "아시아경제",
+    "시사저널",
+    "세계일보"
+   ],
+   "photo_subject": "김건희",
+   "photo_query": "Kim Keon-hee",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: The White House / Public domain",
+    "title": "File:Kim Keon-hee at White House 20230426.png",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "profile",
+   "title": "재판의 두 사람",
+   "rows": [
+    [
+     "김건희",
+     "윤석열 전 대통령의 배우자"
+    ],
+    [
+     "한학자",
+     "통일교 총재"
+    ],
+    [
+     "혐의",
+     "정당법 위반(교인 집단 입당 의혹)"
+    ],
+    [
+     "구형",
+     "각각 징역 2년(특검)"
+    ],
+    [
+     "앞서",
+     "매관매직 징역 5년 확정(12.3)"
+    ],
+    [
+     "선고",
+     "기사로 확인된 일정 없음"
+    ]
+   ],
+   "sources": [
+    "아시아경제",
+    "시사저널",
+    "서울신문"
+   ],
+   "photo_subject": "한학자",
+   "photo_query": "Han Hak-ja",
+   "photo": {
+    "path": "photo1.jpg",
+    "credit": "Photo: hak_ja_han. / CC BY-SA 4.0",
+    "title": "File:Hak ja han.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "무슨 일이에요?",
+   "body": [
+    "4일 서울중앙지법 결심공판에서 특검은 통일교 신자들의 **집단 입당 의혹**과 관련해 김건희 씨와 한학자 총재에게 각각 징역 2년을 구형했다고 보도됐어요.",
+    "구형은 검찰·특검이 재판부에 요청하는 형량이고, **실제 형량은 재판부가 선고**로 정해요."
+   ],
+   "note": {
+    "label": "짚어둘 점",
+    "text": "구형은 판결이 아니에요. 선고 일정은 확인된 기사가 없어요."
+   },
+   "sources": [
+    "아시아경제",
+    "시사저널",
+    "강원도민일보"
+   ],
+   "photo_subject": "대한민국 서울중앙지방법원",
+   "photo_query": "Seoul Central District Court",
+   "photo": {
+    "path": "photo2.jpg",
+    "credit": "Photo: Pauloleong2002 / CC BY-SA 4.0",
+    "title": "File:Court building of Constitutional Court of Korea.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "timeline",
+   "title": "김건희 재판 흐름",
+   "items": [
+    {
+     "date": "11.26",
+     "text": "윤석열, 한덕수 재판 위증 혐의 무죄 확정"
+    },
+    {
+     "date": "12.2",
+     "text": "시민 3만2천여 명, 윤석열·김건희 부부 영치금 가압류 신청"
+    },
+    {
+     "date": "12.3",
+     "text": "김건희 매관매직 징역 5년 확정, 총 확정 형량 9년"
+    },
+    {
+     "date": "12.4",
+     "text": "통일교 집단 입당 의혹, 특검이 징역 2년 구형"
+    }
+   ],
+   "sources": [
+    "세계일보",
+    "국민일보",
+    "법률신문"
+   ],
+   "photo_subject": "윤석열",
+   "photo_query": "Yoon Suk Yeol",
+   "photo": {
+    "path": "photo3.jpg",
+    "credit": "Photo: Presidential Communications Office / Public domain",
+    "title": "File:20241007-PH-SoKor-StateLuncheon-ph3.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "debate",
+   "title": "쟁점은 무엇?",
+   "lead": "특검은 정치 공정성 훼손을 문제 삼았다고 보도됐어요.",
+   "left": {
+    "label": "특검",
+    "points": [
+     "두 사람에게 같은 징역 2년 구형",
+     "김건희 씨를 사건 추진의 핵심 인물로 지목"
+    ]
+   },
+   "right": {
+    "label": "김건희 씨 측",
+    "points": [
+     "혐의를 전면 부인",
+     "통일교가 전당대회에 영향을 미쳤다고 볼 증거가 없다는 취지"
+    ]
+   },
+   "foot": "한학자 총재 측 구체 입장은 이번 기사들에서 확인하지 못했어요. 선고에서 유무죄가 가려질 거예요.",
+   "sources": [
+    "시사저널",
+    "아시아경제"
+   ],
+   "photo_subject": "통일교",
+   "photo_query": "Unification Church",
+   "photo": {
+    "path": "photo4.jpg",
+    "credit": "Photo: Wikimedia Commons / Public domain",
+    "title": "File:Bodacolectivasectamoon.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "outro",
+   "big": "선고",
+   "title": "다음에 볼 것\n재판부의 판단",
+   "body": "구형 이후 남은 절차는 피고인 측 최후변론과 재판부의 선고예요. 선고 일정은 아직 확인되지 않았어요.",
+   "punch": "매관매직 징역 5년 확정 뒤에 또 구형이에요. 권력 곁의 종교 유착 의혹, 재판에서 끝까지 가려져야 해요.",
+   "opinion": "권력과 종교가 얽혔다는 의혹이 재판대에 올랐어요. 구형은 구형일 뿐이지만, 이미 확정 판결을 받은 사람에게 다시 재판이 이어진다는 건 지켜볼 대목이에요. 재판부가 증거로 엄정하게 판단하길 바라요.",
+   "sources": [
+    "시사저널",
+    "세계일보",
+    "서울신문"
+   ]
+  }
+ ],
+ "reel": {
+  "hook": "김건희, 또 구형 떴다",
+  "lines": [
+   {
+    "say": "특검이 통일교 집단 입당 의혹으로 김건희·한학자에게 각각 징역 2년을 구형했어요.",
+    "show": {
+     "type": "number",
+     "label": "특검 구형",
+     "value": "2",
+     "unit": "년씩"
+    }
+   },
+   {
+    "say": "내 눈엔 확정 판결 하루 뒤 또 구형이 나왔으니, 이번 재판도 끝까지 지켜봐야 해요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "재판은\n끝나지 않았다"
+    }
+   },
+   {
+    "say": "구형은 특검이 요청한 형량이고, 실제 형량은 재판부가 선고로 정해요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "특검",
+      "징역 2년 요청"
+     ],
+     "b": [
+      "재판부",
+      "선고로 결정"
+     ]
+    }
+   },
+   {
+    "say": "앞서 3일 대법원은 김건희 씨의 매관매직 징역 5년을 확정했고, 총 확정 형량은 9년이에요.",
+    "show": {
+     "type": "date",
+     "label": "확정 형량",
+     "value": "12.3",
+     "sub": "총 9년"
+    }
+   },
+   {
+    "say": "내 눈엔 권력과 종교 유착 의혹은 선고까지 지켜봐야 할 대목이에요.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "유착 의혹\n선고까지 본다"
+    }
+   }
+  ],
+  "teaser": "재판은 끝나지 않았다",
+  "yt_title": "김건희·한학자 징역 2년씩 구형, 통일교 집단 입당 의혹",
+  "comment": "확정 판결 뒤에 또 구형이 나왔어요. 재판부 판단, 어떻게 보시나요? 👇"
+ }
+}
