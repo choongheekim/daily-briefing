@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-05",
+ "code": "CHOISM",
+ "channel": "left",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "사법 · 재판 지연",
+   "title": [
+    "한덕수 3년,",
+    "최상목은 멈춤"
+   ],
+   "sub": "한쪽은 1심 선고를 받았고, 한쪽은\n기피신청이 대법원에 계류 중이에요",
+   "sticker": [
+    "기피",
+    "계류",
+    "재판"
+   ],
+   "sources": [
+    "뉴스토마토",
+    "TF",
+    "법률신문"
+   ],
+   "photo_subject": "최상목",
+   "photo_query": "Choi Sang-mok",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: 대한민국 국회 / KOGL Type 1",
+    "title": "File:Choi Sang-mok (2024) (cropped).jpg",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "profile",
+   "title": "최상목은 누구?",
+   "rows": [
+    [
+     "직책",
+     "전 경제부총리"
+    ],
+    [
+     "혐의①",
+     "헌법재판관 미임명 직무유기(기소)"
+    ],
+    [
+     "혐의②",
+     "한덕수 재판 위증 혐의(기소)"
+    ],
+    [
+     "기피신청",
+     "위증 재판부에 신청, 3월 기각"
+    ],
+    [
+     "현재",
+     "대법원 재항고 계류(11월 보도)"
+    ]
+   ],
+   "sources": [
+    "뉴스토마토",
+    "법률신문"
+   ],
+   "photo_subject": "최상목",
+   "photo_query": "Choi Sang-mok economist",
+   "photo": {
+    "path": "photo1.jpg",
+    "credit": "Photo: U.S. Department of State / Public domain",
+    "title": "File:Choi Sang-Mok, Republic of Korea Acting President, meets United States Secr",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "timeline",
+   "title": "재판은 어디까지",
+   "items": [
+    {
+     "date": "지난해 11월",
+     "text": "최상목 전 부총리, 한덕수 재판 증언 뒤 **위증 혐의**로 기소"
+    },
+    {
+     "date": "기피신청",
+     "text": "한덕수 1심을 맡았던 재판부가 예단을 가졌다며 **기피신청**"
+    },
+    {
+     "date": "3월",
+     "text": "서울중앙지법, 기피신청 기각"
+    },
+    {
+     "date": "5.12",
+     "text": "서울고법, 즉시항고도 **기각**"
+    },
+    {
+     "date": "5.27",
+     "text": "대법원에 재항고 접수, 11월 11일 보도 기준 168일째 계류"
+    },
+    {
+     "date": "11.30",
+     "text": "한덕수 전 총리, 재판관 미임명 1심 **징역 3년**"
+    }
+   ],
+   "sources": [
+    "법률신문",
+    "뉴스토마토",
+    "TF"
+   ],
+   "photo_subject": "서울중앙지방법원",
+   "photo_query": "Seoul Central District Court",
+   "photo": {
+    "path": "photo2.jpg",
+    "credit": "Photo: Seoul Institute / CC BY 4.0",
+    "title": "File:Government Complex Seoul Main Building.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "한쪽은 선고, 한쪽은 계류",
+   "body": [
+    "서울중앙지법은 11월 30일 헌법재판관 임명을 보류한 혐의(직무유기)로 **한덕수 전 총리에게 징역 3년**을 선고했어요.",
+    "최상목 전 부총리는 별도의 위증 재판에서 낸 기피신청이 대법원에 계류돼 **재판이 멈춰** 있다고 언론이 지적해요. 직무유기 재판 경과는 확인되지 않았어요."
+   ],
+   "note": {
+    "label": "기피신청이란",
+    "text": "재판부가 공정하지 못할 우려가 있을 때 판사를 바꿔 달라고 하는 절차예요."
+   },
+   "sources": [
+    "TF",
+    "법률신문",
+    "뉴스토마토"
+   ],
+   "photo_subject": "한덕수",
+   "photo_query": "Han Duck-soo",
+   "photo": {
+    "path": "photo3.jpg",
+    "credit": "Photo: 제주특별자치도청 정책기획관 / KOGL Type 1",
+    "title": "File:PM Han Duck-soo.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "numbers",
+   "title": "숫자로 보는 지연",
+   "items": [
+    {
+     "value": "173일",
+     "label": "한덕수 재판관\n임명 보류 기간"
+    },
+    {
+     "value": "18일",
+     "label": "퇴임부터 임명까지\n평균 기간"
+    },
+    {
+     "value": "168일",
+     "label": "최상목 기피신청\n대법 계류(11/11 보도)"
+    },
+    {
+     "value": "1.1개월",
+     "label": "올해 상반기 대법 기피·\n제척 평균 처리기간"
+    }
+   ],
+   "sources": [
+    "TF",
+    "뉴스토마토"
+   ],
+   "photo_subject": null,
+   "photo_query": null
+  },
+  {
+   "type": "debate",
+   "title": "지연이냐 권리냐",
+   "lead": "기피신청은 법이 보장한 절차지만, 재판을 늦추는 수단으로 쓰일 수 있다는 지적도 나와요.",
+   "left": {
+    "label": "비판하는 쪽",
+    "points": [
+     "기피신청으로 위증 재판이 장기간 정지",
+     "대법원 판단이 평균보다 오래 걸린다는 지적"
+    ]
+   },
+   "right": {
+    "label": "최상목 측",
+    "points": [
+     "한덕수 1심을 맡았던 재판부라며 기피신청",
+     "재판부가 예단을 가졌다는 취지"
+    ]
+   },
+   "foot": "세계일보는 법원 통계를 인용해 최근 7년간 형사사건 제척·기피·회피 신청 인용이 6건에 그쳤다고 보도했어요.",
+   "sources": [
+    "뉴스토마토",
+    "세계일보",
+    "법률신문"
+   ],
+   "photo_subject": "대한민국 대법원",
+   "photo_query": "Supreme Court of Korea"
+  },
+  {
+   "type": "outro",
+   "big": "대법원",
+   "title": "다음에 볼 것\n재항고 결론",
+   "body": "최상목 전 부총리의 기피신청 재항고에 대법원이 언제 결론을 내는지가 핵심이에요. 결론이 나야 위증 재판이 다시 진행될 수 있어요. 12월 현재 결정 여부와 직무유기 재판 경과는 별도 확인이 필요해요.",
+   "punch": "기피신청은 권리지만 판단이 길어지면 재판도 함께 멈춰요. 시간 끌기가 통한다는 인상을 남기면 사법 신뢰가 흔들려요.",
+   "opinion": "한덕수는 1심에서 징역 3년을 받았는데 최상목의 위증 재판은 기피신청에 멈춰 있어요. 절차상 권리라도 평균 1.1개월이면 끝나는 판단이 보도 기준 168일째라면 설명이 필요해요. 내 눈엔 내란 책임 규명은 선고만이 아니라 속도도 중요해 보여요. 대법원이 어떤 결론을 낼지 지켜봐야 해요.",
+   "sources": [
+    "뉴스토마토",
+    "TF",
+    "법률신문",
+    "세계일보"
+   ],
+   "photo": {
+    "path": "photo6.jpg",
+    "credit": "Photo: 광주광역시 정책기획관 / KOGL Type 1",
+    "title": "File:Meeting between the Governors' Executive Committee and Acting President Cho",
+    "mode": "color",
+    "cy": 0.4
+   }
+  }
+ ],
+ "reel": {
+  "hook": "한덕수는 선고, 최상목은 계류?",
+  "lines": [
+   {
+    "say": "한덕수 전 총리가 11월 30일 헌법재판관 미임명 혐의로 1심 징역 3년을 받았어요.",
+    "show": {
+     "type": "number",
+     "label": "한덕수 1심 선고",
+     "value": "3",
+     "unit": "년"
+    }
+   },
+   {
+    "say": "내 눈엔 한쪽은 선고가 나고 한쪽은 판단이 길어지는 게 이상해 보여요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "한쪽은 선고\n한쪽은 계류"
+    }
+   },
+   {
+    "say": "최상목 전 부총리는 한덕수 1심을 맡았던 재판부에 기피신청을 냈고, 일부 언론은 재판 지연을 지적해요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "언론",
+      "지연 지적"
+     ],
+     "b": [
+      "최상목 측",
+      "재판부 예단"
+     ]
+    }
+   },
+   {
+    "say": "뉴스토마토는 11월 11일 기피신청이 대법원에 168일째 계류 중이라고 전했고, 대법원 평균 처리기간은 상반기 1.1개월이에요.",
+    "show": {
+     "type": "number",
+     "label": "대법 계류(11/11 보도)",
+     "value": "168",
+     "unit": "일"
+    }
+   },
+   {
+    "say": "이건 내 생각인데, 절차를 이용한 시간 끌기가 통하면 책임 규명이 늦어질 수 있어요.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "시간 끌기가\n통하면 안 돼요"
+    }
+   }
+  ],
+  "teaser": "시간 끌기가 통해선 안 된다",
+  "yt_title": "한덕수는 징역 3년, 최상목은 왜 멈춰 있나?",
+  "comment": "기피신청 반년째, 정당한 권리일까요 시간 끌기일까요? 👇"
+ }
+}
