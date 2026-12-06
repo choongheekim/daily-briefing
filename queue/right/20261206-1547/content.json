@@ -1,0 +1,251 @@
+{
+ "date": "2026-12-06",
+ "code": "GUMIFAB",
+ "channel": "right",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "경제 · 반도체 입지",
+   "title": [
+    "구미 외면?",
+    "반도체 팹 논란"
+   ],
+   "sub": "장동혁 대표가 구미 산단을 찾아\n정부의 반도체 입지 정책을 비판했어요",
+   "sticker": [
+    "구미",
+    "반도체",
+    "형평성"
+   ],
+   "sources": [
+    "뉴스1",
+    "메트로서울",
+    "네이트뉴스"
+   ],
+   "photo_subject": "장동혁",
+   "photo_query": "Jang Dong-hyuk",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: *Youngjin / CC BY-SA 3.0",
+    "title": "File:Government Complex Sejong 20190611 01.jpg",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "story",
+   "title": "구미서 던진 직격",
+   "body": [
+    "국민의힘 장동혁 대표는 6일 경북 구미 국가5산단을 찾아 **반도체 팹 입지 여건**을 갖춘 구미를 정부가 외면한다는 취지로 비판했어요.",
+    "정부가 지역균형발전을 말하면서 다른 지역에 사업을 몰아준다는 주장이에요. 호남 계획이 선거를 앞두고 바뀌었고 광주는 원래 패키징 거점이었다는 주장도 했어요(뉴스1, 뉴시스 보도)."
+   ],
+   "note": {
+    "label": "같은 날 일정",
+    "text": "김장호 구미시장, 강명구 의원 등이 동행했고 **신공항 국비 지원**을 촉구하는 피켓 시위도 있었어요."
+   },
+   "sources": [
+    "뉴스1",
+    "메트로서울",
+    "뉴시스"
+   ],
+   "photo_subject": "구미 국가산업단지",
+   "photo_query": "Gumi National Industrial Complex"
+  },
+  {
+   "type": "timeline",
+   "title": "구미 반도체 논란",
+   "items": [
+    {
+     "date": "2023",
+     "text": "구미, **반도체 특화단지**로 지정"
+    },
+    {
+     "date": "6.25",
+     "text": "구미시, 5산단 2단계 팹 부지 **평당 1000원** 공급안 발표"
+    },
+    {
+     "date": "8.12",
+     "text": "국회 산자위서 산업부 장관 업무보고, 호남 부지 관련 발언"
+    },
+    {
+     "date": "8.15",
+     "text": "김장호 구미시장, 장관의 용지 부족 발언에 **팩트 바로잡겠다**며 반박"
+    },
+    {
+     "date": "12.6",
+     "text": "장동혁 대표 구미 방문, 정부의 **불균형 정책** 비판"
+    }
+   ],
+   "sources": [
+    "데일리안",
+    "뉴스1",
+    "메트로서울"
+   ],
+   "photo_subject": "대한민국 산업통상부",
+   "photo_query": "Ministry of Trade Industry and Energy South Korea",
+   "photo": {
+    "path": "photo2.jpg",
+    "credit": "Photo: Minseong Kim / CC BY-SA 4.0",
+    "title": "File:Ministry of Trade, Industry and Energy(South Korea).JPG",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "numbers",
+   "title": "숫자로 보는 쟁점",
+   "items": [
+    {
+     "value": "82만평",
+     "label": "구미시가 밝힌\n산업용지 규모"
+    },
+    {
+     "value": "4기",
+     "label": "구미시 주장\n들어설 수 있는 팹"
+    },
+    {
+     "value": "1000원",
+     "label": "구미시 제안\n평당 부지 가격"
+    },
+    {
+     "value": "168만평",
+     "label": "5산단 2단계\n전체 면적"
+    }
+   ],
+   "sources": [
+    "데일리안",
+    "더팩트",
+    "헤럴드경제"
+   ],
+   "photo_subject": null,
+   "photo_query": null
+  },
+  {
+   "type": "debate",
+   "title": "구미 vs 정부",
+   "lead": "구미 용지가 충분한지, 호남 입지가 정치 논리인지를 두고 주장이 엇갈려요.",
+   "left": {
+    "label": "장동혁·구미시",
+    "points": [
+     "팹 기반 갖춘 구미를 외면했다",
+     "선거 앞두고 계획이 뒤바뀌었다"
+    ]
+   },
+   "right": {
+    "label": "산업부 입장",
+    "points": [
+     "여러 후보지를 두고 협의한다",
+     "최종 결정은 기업이 한다"
+    ]
+   },
+   "foot": "산업부는 호남 부지가 전국 후보지를 협의한 뒤 기업이 최종 결정한다는 설명자료를 냈어요. 이번 장 대표 주장에 대한 별도 공식 답변은 확인되지 않았어요.",
+   "sources": [
+    "데일리안",
+    "뉴스1",
+    "메트로서울"
+   ],
+   "photo_subject": "김장호",
+   "photo_query": "Kim Jang-ho Gumi mayor",
+   "photo": {
+    "path": "photo4.jpg",
+    "credit": "Photo: Hoseoklee88 / CC BY-SA 3.0",
+    "title": "File:Central Government Complex (Annex), Seoul (정부서울청사 별관).JPG",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "신공항 형평성 주장",
+   "body": [
+    "장 대표는 이날 구미에서 **TK신공항** 국비 지원을 촉구했어요(뉴시스 보도).",
+    "국민의힘 측은 대구 군 공항 이전 공공자금관리기금 융자가 내년 예산안에 반영되지 않았고, 광주 군 공항에는 재원이 반영됐다며 형평성 문제를 제기해 왔어요."
+   ],
+   "note": {
+    "label": "확인 필요",
+    "text": "정부가 대구와 광주를 달리 대했는지에 대한 **정부 측 설명**은 확인되지 않았어요."
+   },
+   "sources": [
+    "뉴시스",
+    "매일신문"
+   ],
+   "photo_subject": "대구공항",
+   "photo_query": "Daegu International Airport",
+   "photo": {
+    "path": "photo5.jpg",
+    "credit": "Photo: 대구광역시 / KOGL Type 1",
+    "title": "File:대구국제공항.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "outro",
+   "big": "12.6",
+   "title": "다음에 볼 것\n반도체 입지 공방",
+   "body": "정부가 이번 지적에 어떤 입장을 낼지, 호남 반도체 부지 선정 기준과 기업 결정 과정이 공개될지가 관전 포인트예요.",
+   "punch": "지역균형을 외치면서 반도체는 왜 호남인가? 선정 기준부터 공개하라.",
+   "opinion": "반도체 입지는 표심이 아니라 용수·전력·부지 같은 산업 경쟁력으로 정해야 해요. 구미 용지가 부족하다는 근거와 평가 결과를 투명하게 공개하지 않으면 정치적 고려가 있었다는 의심을 피하기 어렵다고 봐요.",
+   "sources": [
+    "뉴스1",
+    "메트로서울",
+    "데일리안",
+    "뉴시스"
+   ]
+  }
+ ],
+ "reel": {
+  "hook": "구미 용지 부족? 시는 82만평",
+  "lines": [
+   {
+    "say": "장동혁 대표가 6일 구미 산단을 찾아, 정부가 반도체 팹 입지로 구미를 외면한다고 비판했어요.",
+    "show": {
+     "type": "word",
+     "label": "6일 구미 방문",
+     "text": "구미 외면\n주장"
+    }
+   },
+   {
+    "say": "내 눈엔 지역균형을 말하면서 반도체는 호남으로 간다는 의심이 나올 만해요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "균형 외치며\n호남만?"
+    }
+   },
+   {
+    "say": "산업부 장관의 용지 부족 발언에 구미시장은 산업용지 82만평이 있다며 사실과 다르다고 반박했어요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "구미시",
+      "용지 82만평"
+     ],
+     "b": [
+      "산업부 장관",
+      "용지 부족 발언"
+     ]
+    }
+   },
+   {
+    "say": "구미는 2023년 반도체 특화단지로 지정됐고, 구미시는 5산단 2단계에 팹 4기가 들어설 수 있다고 주장해요.",
+    "show": {
+     "type": "number",
+     "label": "구미시 주장 팹",
+     "value": "4",
+     "unit": "기"
+    }
+   },
+   {
+    "say": "묻고 싶어요. 부족하다는 근거와 평가 결과를 왜 공개 안 하나요? 공개 안 하면 정치 논리라는 의심만 커져요.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "근거 공개\n안 하나?"
+    }
+   }
+  ],
+  "teaser": "입지 기준부터 공개해야",
+  "yt_title": "장동혁 구미 직격, 반도체 팹 왜 호남이었나?",
+  "comment": "반도체 입지, 산업 논리로 정해야 할까요 지역 안배도 필요할까요? 👇"
+ }
+}
