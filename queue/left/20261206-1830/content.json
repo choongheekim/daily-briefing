@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-06",
+ "code": "YTNCHU",
+ "channel": "left",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "사회 · YTN 민영화 수사",
+   "title": [
+    "추경호 대구시장",
+    "피의자 소환"
+   ],
+   "sub": "YTN 지분 매각 부당개입 의혹\n직권남용 혐의로 특수본 조사 받았어요",
+   "sticker": [
+    "소환",
+    "직권남용",
+    "YTN"
+   ],
+   "photo_subject": "추경호",
+   "photo_query": "Choo Kyung-ho",
+   "sources": [
+    "헤럴드경제",
+    "미디어펜",
+    "공감신문"
+   ],
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: 국민의힘TV / CC BY 3.0",
+    "title": "File:Choo Kyung-ho's Portrait (2024.5).png",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "story",
+   "title": "무슨 일이에요?",
+   "body": [
+    "내란 특수본이 6일 오전 9시 30분쯤부터 추경호 대구시장을 **직권남용 혐의 피의자**로 불러 조사했다고 헤럴드경제 등이 보도했어요.",
+    "추 시장은 YTN 지분 매각 당시 부총리 겸 기획재정부 장관이었어요. 이 사건으로 수사기관 조사를 받은 건 **처음**이라고 전해졌어요."
+   ],
+   "note": {
+    "label": "수사 쟁점",
+    "text": "한전KDN·마사회의 YTN 지분을 유진그룹에 팔고 최대주주 변경을 승인하는 과정에 **정부의 부당한 개입**이 있었는지를 살펴요."
+   },
+   "photo_subject": "대한민국 경찰청",
+   "photo_query": "Korean National Police Agency",
+   "sources": [
+    "헤럴드경제",
+    "미디어펜",
+    "공감신문"
+   ],
+   "photo": {
+    "path": "photo1.jpg",
+    "credit": "Photo: User:G43 / CC BY 3.0",
+    "title": "File:Korean National Police Agency Building01.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "timeline",
+   "title": "YTN 매각 일지",
+   "items": [
+    {
+     "date": "2023.10",
+     "text": "유진그룹, YTN 지분 **낙찰**"
+    },
+    {
+     "date": "2024.2",
+     "text": "방통위, 2인 체제로 최대주주 변경 **승인**"
+    },
+    {
+     "date": "2025.4",
+     "text": "언론노조 YTN지부, 추경호·윤석열 전 대통령 등 **고발**"
+    },
+    {
+     "date": "2025.11",
+     "text": "서울행정법원, 방통위 승인 **취소 판결**"
+    },
+    {
+     "date": "2025.12",
+     "text": "유진이엔티, 서울고법에 **항소**"
+    },
+    {
+     "date": "2026.11.18",
+     "text": "경찰, 김홍일 전 방통위원장 피의자 조사"
+    },
+    {
+     "date": "12.6",
+     "text": "추경호 대구시장 **소환 조사**"
+    }
+   ],
+   "photo_subject": "YTN",
+   "photo_query": "YTN Korea",
+   "sources": [
+    "헤럴드경제",
+    "미디어펜",
+    "세계일보"
+   ],
+   "photo": {
+    "path": "photo2.jpg",
+    "credit": "Photo: Dasom89 / CC BY-SA 4.0",
+    "title": "File:YTN NEWSQUARE.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "numbers",
+   "title": "숫자로 보는 사건",
+   "items": [
+    {
+     "value": "30.95%",
+     "label": "매각된\nYTN 지분"
+    },
+    {
+     "value": "2곳",
+     "label": "지분 보유 공기업\n한전KDN·마사회"
+    },
+    {
+     "value": "첫 조사",
+     "label": "추경호 시장\n이 사건 첫 조사"
+    },
+    {
+     "value": "12.18",
+     "label": "방통위 승인 취소\n항소심 선고"
+    }
+   ],
+   "photo_subject": null,
+   "photo_query": null,
+   "sources": [
+    "헤럴드경제",
+    "ZDNet코리아",
+    "미디어스"
+   ],
+   "photo": {
+    "path": "photo3.jpg",
+    "credit": "Photo: 광주광역시 / KOGL Type 1",
+    "title": "File:Choo Kyung-ho 20230714.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "debate",
+   "title": "고발인 vs 추경호",
+   "lead": "추 시장 본인의 공식 입장은 아직 보도에서 확인되지 않았어요.",
+   "left": {
+    "label": "언론노조 YTN지부",
+    "points": [
+     "매각 과정 개입 의혹으로 고발",
+     "2인 체제 승인 취소 1심 판결"
+    ]
+   },
+   "right": {
+    "label": "추경호 대구시장",
+    "points": [
+     "피의자 신분 조사 진행",
+     "공식 입장은 확인 안 돼요"
+    ]
+   },
+   "foot": "모든 내용은 수사 단계 보도예요. 혐의가 확정된 것은 아니고 수사 결과와 법원 판단을 지켜봐야 해요.",
+   "photo_subject": "서울행정법원",
+   "photo_query": "Seoul Administrative Court",
+   "sources": [
+    "헤럴드경제",
+    "미디어펜",
+    "공감신문"
+   ],
+   "photo": {
+    "path": "photo4.jpg",
+    "credit": "Photo: 고려 / CC BY 4.0",
+    "title": "File:Flower wreaths to express support for Prosecutor General Yoon Seok-youl sta",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "outro",
+   "big": "12.18",
+   "title": "다음에 볼 것\n항소심 선고",
+   "body": "방통위의 YTN 최대주주 변경 승인 취소 **항소심 선고**가 18일 예정돼 있어요. 특수본 수사는 당시 정부 고위 관계자로 확대되는 양상이라고 전해졌어요.",
+   "punch": "공기업 지분을 판 YTN 매각에 대구시장까지 피의자로 불렸다. 의혹이 사실인지 끝까지 가려야 한다.",
+   "opinion": "혐의는 수사와 재판으로 가려질 일이에요. 다만 정부가 언론사 지분 매각에 부당하게 손댔다는 의혹이 사실이라면, 책임을 분명히 물어야 한다고 봐요. 반대로 위법이 없었다면 그 점도 분명히 밝혀져야 해요.",
+   "sources": [
+    "헤럴드경제",
+    "미디어펜",
+    "공감신문",
+    "경향신문",
+    "이투데이",
+    "ZDNet코리아"
+   ],
+   "photo": {
+    "path": "photo5.jpg",
+    "credit": "Photo: 광주광역시 / KOGL Type 1",
+    "title": "File:Choo Kyung-ho and Kang Gi-jung 20230714 (02).jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  }
+ ],
+ "reel": {
+  "hook": "대구시장이 피의자로 불려갔다",
+  "lines": [
+   {
+    "say": "내란 특수본이 6일 추경호 대구시장을 YTN 민영화 부당개입 의혹, 직권남용 혐의 피의자로 조사했어요.",
+    "show": {
+     "type": "word",
+     "label": "특수본 소환",
+     "text": "추경호\n피의자 조사"
+    }
+   },
+   {
+    "say": "공기업 지분을 판 언론사 매각에 정부가 손댔다는 의혹이라면, 내 눈엔 가볍게 넘길 일이 아니에요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "언론사 매각에\n정부 개입 의혹"
+    }
+   },
+   {
+    "say": "수사 쟁점은 YTN 지분 30.95%를 유진그룹에 판 과정과 방통위 승인에 정부 개입이 있었는지예요.",
+    "show": {
+     "type": "number",
+     "label": "매각된 YTN 지분",
+     "value": "30.95",
+     "unit": "%"
+    }
+   },
+   {
+    "say": "앞서 서울행정법원은 방통위 2인 체제의 최대주주 변경 승인이 위법하다고 판결했고, 항소심은 18일 나와요.",
+    "show": {
+     "type": "date",
+     "label": "방통위 승인 항소심",
+     "value": "12.18",
+     "sub": "선고 예정"
+    }
+   },
+   {
+    "say": "혐의는 아직 확정되지 않았으니, 내 눈엔 수사와 재판에서 사실이 분명히 가려지는 게 먼저예요.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "사실부터\n가려야 한다"
+    }
+   }
+  ],
+  "teaser": "수사는 이제 시작이다",
+  "yt_title": "추경호 대구시장, 피의자 소환… YTN 민영화 개입 의혹",
+  "comment": "YTN 지분 매각 의혹, 철저히 수사해야 할까요? 여러분 생각은요? 👇"
+ }
+}
