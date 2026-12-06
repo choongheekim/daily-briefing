@@ -1,0 +1,256 @@
+{
+ "date": "2026-12-06",
+ "code": "MARTIAL2",
+ "channel": "left",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "정치 · 계엄 2주기",
+   "title": [
+    "계엄 2주기,",
+    "‘만세’가 나왔다"
+   ],
+   "sub": "구치소 앞 ‘윤 어게인’, 황교안 계엄 재연 예고, 전한길 창당까지\n극우 행사 흐름을 정리했어요",
+   "sticker": [
+    "계엄",
+    "만세",
+    "사과"
+   ],
+   "sources": [
+    "JTBC",
+    "주간경향",
+    "경향신문"
+   ],
+   "photo_subject": "서울구치소",
+   "photo_query": "Seoul Detention Center",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: Republic of Korea from Seoul, Republic of Korea / CC BY-SA 2.0",
+    "title": "File:Acting President Hwang Public Address 01 (31429458551).jpg",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "timeline",
+   "title": "계엄 2주기 주간",
+   "items": [
+    {
+     "date": "11.27",
+     "text": "내란특검, 황교안 내란선동 혐의 결심공판서 **징역 10년 구형**"
+    },
+    {
+     "date": "12월 초",
+     "text": "전한길 씨, 올해 안 **10만 당원** 모집 목표 밝힘"
+    },
+    {
+     "date": "12.3",
+     "text": "전한길 씨 주도 ‘청년당’(가칭) 창당준비위 발기인대회, 약 300명 참석(주간경향)"
+    },
+    {
+     "date": "12.3",
+     "text": "신자유연대, 국회의사당역 앞서 ‘계엄 2주년’ 계엄 옹호 집회"
+    },
+    {
+     "date": "12.3",
+     "text": "황교안 전 총리, 밤 10시 27분 **계엄 선포 재연** 예고, 경찰은 재현 시도 금지 제한통고"
+    },
+    {
+     "date": "12.5",
+     "text": "서울구치소 앞 ‘윤 어게인’ 집회, 계엄 선포 영상에 환호가 나왔다고 JTBC 보도"
+    }
+   ],
+   "sources": [
+    "주간경향",
+    "JTBC",
+    "경향신문",
+    "세계일보"
+   ],
+   "photo_subject": "황교안",
+   "photo_query": "Hwang Kyo-ahn",
+   "photo": {
+    "path": "photo1.jpg",
+    "credit": "Photo: Jim Mattis / CC BY 2.0",
+    "title": "File:Defense Secretary James Mattis meets with the acting President of the Repub",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "무엇이 벌어졌나",
+   "body": [
+    "12·3 계엄 2주년인 3일, 서울 곳곳에서 계엄을 옹호하는 집회가 열렸어요. 참가자들은 **‘계엄은 정당했다’**는 취지의 구호를 외쳤다고 주간경향이 전했어요.",
+    "5일에는 서울구치소 앞 ‘윤 어게인’ 집회에서 계엄 선포 영상이 나오자 **지지자들이 환호했다**고 JTBC가 보도했어요."
+   ],
+   "note": {
+    "label": "확인 범위",
+    "text": "황교안 씨 재연 행사는 경찰이 재현 시도를 금지하는 제한통고를 내렸고, 실제 진행 양상은 보도마다 달라요."
+   },
+   "sources": [
+    "주간경향",
+    "JTBC",
+    "경향신문"
+   ],
+   "photo_subject": "서울구치소",
+   "photo_query": "Seoul Detention Center"
+  },
+  {
+   "type": "numbers",
+   "title": "숫자로 보는 흐름",
+   "items": [
+    {
+     "value": "10년",
+     "label": "황교안 씨에게\n특검 구형량"
+    },
+    {
+     "value": "1.28",
+     "label": "황교안 씨\n1심 선고 예정일"
+    },
+    {
+     "value": "약 300명",
+     "label": "전한길 씨 창당\n발기인대회 참석"
+    },
+    {
+     "value": "10만",
+     "label": "올해 안 모집\n목표 당원 수"
+    }
+   ],
+   "sources": [
+    "주간경향",
+    "세계일보",
+    "연합뉴스"
+   ],
+   "photo_subject": null,
+   "photo_query": null
+  },
+  {
+   "type": "story",
+   "title": "국민의힘의 반응",
+   "body": [
+    "장동혁 대표는 3일 천안 현장 최고위에서 별도의 계엄 사과 없이 정부·여당의 **‘내란몰이’**를 비판하고 ‘진짜 내란을 벌이는 자가 누구냐’는 취지로 말했어요(주간경향).",
+    "같은 날 당 안에서는 사과의 진정성을 두고 우려가 나오고, 일부 의원이 SNS로 사과 입장을 밝히는 등 지도부의 사과와 쇄신을 요구하는 목소리가 이어졌다고 보도됐어요."
+   ],
+   "note": {
+    "label": "주의",
+    "text": "국민의힘이 해당 집회를 주최·지원했다는 근거는 확인되지 않았어요."
+   },
+   "sources": [
+    "주간경향",
+    "뉴시스"
+   ],
+   "photo_subject": "장동혁",
+   "photo_query": "Jang Dong-hyuk",
+   "photo": {
+    "path": "photo4.jpg",
+    "credit": "Photo: 고려 / CC BY 4.0",
+    "title": "File:People Power Party's badge.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "debate",
+   "title": "계엄을 보는 두 시선",
+   "lead": "계엄 2주기에 극우 단체는 계엄 옹호 구호를, 특검은 엄중 처벌을 내세웠어요.",
+   "left": {
+    "label": "극우 단체",
+    "points": [
+     "계엄은 정당했다는 취지",
+     "계엄 2주년 기념 집회 개최"
+    ]
+   },
+   "right": {
+    "label": "특검",
+    "points": [
+     "황교안 SNS 글은 내란선동",
+     "법무장관·총리 경력, 위험성 강조"
+    ]
+   },
+   "foot": "황교안 씨 측은 선동 의도가 없었다며 혐의를 부인하고 있고, 1심 선고는 내년 1월 28일 예정이에요.",
+   "sources": [
+    "주간경향",
+    "세계일보",
+    "코리아센터"
+   ],
+   "photo_subject": "황교안",
+   "photo_query": "Hwang Kyo-ahn Seoul",
+   "photo": {
+    "path": "photo5.jpg",
+    "credit": "Photo: The White House from Washington, DC / Public domain",
+    "title": "File:Vice President Mike Pence & Acting Republic of Korea President Hwang Kyo-ah",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "outro",
+   "big": "1.28",
+   "title": "다음에 볼 것\n황교안 1심 선고",
+   "body": "황교안 씨의 내란선동 혐의 1심 선고가 내년 1월 28일 열릴 예정이에요. 전한길 씨 창당 절차와 국민의힘 지도부의 계엄 사과 관련 입장 변화도 주목돼요.",
+   "punch": "2년이 지났는데 계엄 선포 영상에 만세를 외치는 장면이 나왔다. 분명한 사과가 없는 정치가 그 자리를 키우는 건 아닌가.",
+   "opinion": "계엄 선포 영상에 만세를 외치는 장면이 나오는데, 지도부가 사과 요구에 ‘진짜 내란’ 발언으로 맞서는 모습이 이 분위기를 키울 수 있다고 봐요. 국민의힘이 극우와 선을 긋고 계엄을 분명히 사과하지 않는 한 내란 청산 논란은 이어질 거예요. 끝까지 책임을 물어야 해요.",
+   "sources": [
+    "JTBC",
+    "주간경향",
+    "세계일보",
+    "연합뉴스"
+   ]
+  }
+ ],
+ "reel": {
+  "hook": "계엄 영상에 만세가 나왔다",
+  "lines": [
+   {
+    "say": "5일 서울구치소 앞 윤 어게인 집회에서 계엄 선포 영상에 환호가 나왔다고 JTBC가 보도했어요.",
+    "show": {
+     "type": "word",
+     "label": "JTBC 보도",
+     "text": "계엄 영상\n환호"
+    }
+   },
+   {
+    "say": "내 눈엔 계엄 2년 만에 만세라니, 헌정 질서가 너무 가볍게 여겨지는 것 같아요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "헌정 질서가\n가벼워졌나"
+    }
+   },
+   {
+    "say": "3일엔 황교안 씨가 계엄 재연을 예고했고, 장동혁 대표는 별도 사과 없이 내란몰이를 비판했어요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "황교안 씨",
+      "계엄 선포 재연 예고"
+     ],
+     "b": [
+      "장동혁 대표",
+      "사과 없이 내란몰이 비판"
+     ]
+    }
+   },
+   {
+    "say": "황교안 씨는 내란선동 혐의로 징역 10년 구형을 받았고, 선고는 내년 1월 28일이에요.",
+    "show": {
+     "type": "date",
+     "label": "황교안 1심 선고",
+     "value": "1.28",
+     "sub": "구형 징역 10년"
+    }
+   },
+   {
+    "say": "이건 내 해석인데, 지도부가 사과를 피하는 사이 극우가 계엄을 미화할 공간이 커질 수 있다고 봐요.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "사과 피하면\n미화가 커진다"
+    }
+   }
+  ],
+  "teaser": "사과 없는 정치가 키웠다",
+  "yt_title": "계엄 2주기, 구치소 앞 ‘만세’… 황교안은 계엄 재연까지?",
+  "comment": "계엄 2주기에도 사과 없는 정치, 여러분은 어떻게 보시나요? 👇"
+ }
+}
