@@ -1,0 +1,235 @@
+{
+ "date": "2026-12-06",
+ "code": "IDUFORUM",
+ "channel": "left",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "정치 · 국민의힘 방미",
+   "title": [
+    "미국 IDU 포럼서",
+    "탄핵 반대 호소"
+   ],
+   "sub": "국민의힘이 미국까지 가서\n대법원장 탄핵 반대를 호소했어요",
+   "sticker": [
+    "방미",
+    "IDU",
+    "탄핵"
+   ],
+   "photo_subject": "정희용",
+   "photo_query": "Jeong Hee-yong",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: Ted Buracas / CC BY 2.0",
+    "title": "File:Harper,-Stephen-Jan-23-06.jpg",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "story",
+   "title": "워싱턴에서 벌어진 일",
+   "body": [
+    "국민의힘 정희용 사무총장은 장동혁 대표의 특사 자격으로 3일 전후 미국 워싱턴DC에서 열린 **IDU 포럼**에 참석했고, 당은 6일 결과를 공개했어요(뉴스1·서울경제 등).",
+    "IDU는 전 세계 80여 개 중도·우파 정당이 모인 국제 연합체로, 국민의힘은 1992년부터 정회원이에요. 정 사무총장은 스티븐 하퍼 의장(전 캐나다 총리)에게 조작기소 특검법과 **대법원장 탄핵 추진**이 삼권분립을 해칠 수 있다고 우려를 전했다고 당이 밝혔어요."
+   ],
+   "note": {
+    "label": "피켓 행사",
+    "text": "두 사람은 사법부 독립을 지키자는 영어 문구 피켓을 들고 사진을 찍었다고 당이 공개했어요."
+   },
+   "sources": [
+    "뉴스1",
+    "서울경제",
+    "뉴스핌"
+   ],
+   "photo_subject": "정희용",
+   "photo_query": "Washington D.C.",
+   "photo": {
+    "path": "photo1.jpg",
+    "credit": "Photo: White House photo by Pete Souza / Public domain",
+    "title": "File:Barack Obama meets Stephen Harper.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "누구를 만났나",
+   "body": [
+    "당 발표에 따르면 정 사무총장은 포럼 기간 스콧 모리슨·토니 애벗 전 호주 총리, 페트로 포로셴코 전 우크라이나 대통령, 미국 하원의원 등을 만나 **한국 정치 상황**을 설명했어요.",
+    "하퍼 의장이 중요한 문제라며 공감을 표했다는 내용도 **국민의힘 측 설명**에 근거한 보도예요. IDU 측의 별도 공식 입장은 확인되지 않았어요."
+   ],
+   "note": null,
+   "sources": [
+    "뉴스1",
+    "서울경제",
+    "아시아경제"
+   ],
+   "photo_subject": "스티븐 하퍼",
+   "photo_query": "Stephen Harper",
+   "photo": {
+    "path": "photo2.jpg",
+    "credit": "Photo: World Economic Forum / Remy Steinegger / CC BY-SA 2.0",
+    "title": "File:Stephen Harper by Remy Steinegger Infobox.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "timeline",
+   "title": "탄핵 정국 흐름",
+   "items": [
+    {
+     "date": "11.30",
+     "text": "전국법관대표회의, 부당한 탄핵 시도에 **반대** 입장"
+    },
+    {
+     "date": "12.3",
+     "text": "계엄 2주기 · 정희용 사무총장 **IDU 포럼** 참석(3일 전후)"
+    },
+    {
+     "date": "12.4",
+     "text": "전국법원장회의 후 법원장들 탄핵 반대 입장 발표(보도)"
+    },
+    {
+     "date": "12.6",
+     "text": "국민의힘, 정희용 방미 결과 공개"
+    },
+    {
+     "date": "12.9",
+     "text": "정기국회 종료 · 민주당 의총 보고 예정(보도)"
+    },
+    {
+     "date": "12.15",
+     "text": "조희대 대법원장 탄핵안 처리 **가능성**(보도)"
+    }
+   ],
+   "sources": [
+    "연합뉴스",
+    "세계일보",
+    "뉴스1"
+   ],
+   "photo_subject": "대한민국 대법원",
+   "photo_query": "Supreme Court of Korea",
+   "photo": {
+    "path": "photo3.jpg",
+    "credit": "Photo: Republic of Korea from Seoul, Republic of Korea / CC BY-SA 2.0",
+    "title": "File:Korea Stephen Harper Canada PM 04 (13077265354).jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "debate",
+   "title": "탄핵 추진 공방",
+   "lead": "더불어민주당의 조희대 대법원장 탄핵 추진을 두고 여야가 맞서고 있어요.",
+   "left": {
+    "label": "국민의힘",
+    "points": [
+     "탄핵은 삼권분립 훼손",
+     "국제사회에도 우려 알리겠다"
+    ]
+   },
+   "right": {
+    "label": "더불어민주당",
+    "points": [
+     "한덕수 판결 등 사법부 책임 추궁",
+     "연내 국회 의결 추진"
+    ]
+   },
+   "foot": "국민의힘은 탄핵 추진이 사법부 독립을 해친다고 주장하고, 민주당은 정기국회 종료일 의총 보고 뒤 연내 처리를 목표로 일정을 조율하는 것으로 보도됐어요.",
+   "sources": [
+    "연합뉴스",
+    "세계일보",
+    "뉴스1"
+   ],
+   "photo_subject": "국회의사당 (대한민국)",
+   "photo_query": "National Assembly Proceeding Hall"
+  },
+  {
+   "type": "outro",
+   "big": "12.9",
+   "title": "다음에 볼 것\n탄핵안 의총 보고",
+   "body": "민주당은 9일 의원총회 보고 뒤 15일 처리를 검토하는 것으로 보도됐어요. 발의 시점은 아직 정해지지 않은 것으로 전해졌어요.",
+   "punch": "사법부 독립을 외치려면 계엄에 대한 입장부터 분명히 밝히는 게 먼저 아닐까요?",
+   "opinion": "삼권분립을 지키겠다며 해외까지 나선 건 눈길을 끌지만, 내 눈엔 국내에서 설득하는 일이 더 중요해 보여요. 사법 독립이 소중하다면 계엄에 대한 당의 입장도 국민 앞에 분명히 설명하는 게 순서라고 봐요.",
+   "sources": [
+    "뉴스1",
+    "서울경제",
+    "세계일보",
+    "연합뉴스",
+    "뉴스핌"
+   ]
+  }
+ ],
+ "reel": {
+  "hook": "탄핵 반대, 미국까지 갔다?",
+  "lines": [
+   {
+    "say": "국민의힘 정희용 사무총장이 장동혁 대표 특사로 미국 IDU 포럼에서 대법원장 탄핵 반대를 호소했다고 당이 밝혔어요.",
+    "show": {
+     "type": "word",
+     "label": "방미",
+     "text": "IDU 포럼\n탄핵 반대"
+    }
+   },
+   {
+    "say": "내 눈엔 계엄에 대한 입장 설명 없이 해외에서 삼권분립을 말하는 게 어색해 보여요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "입장 설명 먼저?"
+    }
+   },
+   {
+    "say": "국민의힘은 탄핵이 삼권분립 훼손이라 하고, 민주당은 사법부 책임을 묻는 거라 맞서요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "국민의힘",
+      "삼권분립 훼손"
+     ],
+     "b": [
+      "민주당",
+      "사법부 책임 추궁"
+     ]
+    }
+   },
+   {
+    "say": "민주당은 9일 의총 보고 뒤 15일 처리를 검토하는 것으로 보도됐어요.",
+    "show": {
+     "type": "steps",
+     "label": "탄핵 일정(보도)",
+     "items": [
+      [
+       "12.4",
+       "법원장들 반대 입장",
+       1
+      ],
+      [
+       "12.9",
+       "의총 보고(예정)",
+       0
+      ],
+      [
+       "12.15",
+       "처리 검토",
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "say": "이건 제 해석인데, 국내 설득이 쉽지 않으니 국제 여론전으로 판을 키우려는 걸로 보여요.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "해외\n여론전?"
+    }
+   }
+  ],
+  "teaser": "국내 설명이 먼저예요",
+  "yt_title": "정희용, 미국까지 가서 '탄핵 반대' 호소… 국내 설명은?",
+  "comment": "국민의힘의 해외 연대 호소, 삼권분립 수호일까요 여론전일까요? 👇"
+ }
+}
