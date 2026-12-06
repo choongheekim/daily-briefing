@@ -1,0 +1,261 @@
+{
+ "date": "2026-12-07",
+ "code": "CHOHEE",
+ "channel": "right",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "국회 · 대법원장 탄핵",
+   "title": [
+    "법원장 46명이",
+    "반대하는데"
+   ],
+   "sub": "민주당은 9일 의총을 거쳐 연내 처리 수순\n오늘은 서울중앙지법이 입장을 내요",
+   "sticker": [
+    "탄핵",
+    "의총",
+    "판사회의"
+   ],
+   "sources": [
+    "디지털타임스",
+    "서울신문",
+    "세계일보"
+   ],
+   "photo_subject": "조희대",
+   "photo_query": "Cho Hee-de",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: frakorea / CC BY 2.0",
+    "title": "File:Seoul-National.Assembly-01.jpg",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "story",
+   "title": "무슨 일이에요?",
+   "body": [
+    "더불어민주당이 조희대 대법원장 탄핵소추안(약 260쪽)을 **9일 의원총회**에서 보고한 뒤 연내 처리를 목표로 절차를 밟고 있다는 보도가 나왔어요.",
+    "같은 날인 7일, 전국 최대 법원인 **서울중앙지법**에서 단독판사회의와 부장판사회의가 각각 열려 탄핵 추진에 대한 입장을 논의해요."
+   ],
+   "note": {
+    "label": "배경",
+    "text": "앞서 4일 전국 법원장 46명이 ‘부당한 탄핵 등 정치적 시도에 단호히 반대한다’는 공동 입장을 냈어요."
+   },
+   "sources": [
+    "디지털타임스",
+    "파이낸셜뉴스"
+   ],
+   "photo_subject": "서울중앙지방법원",
+   "photo_query": "Seoul Central District Court"
+  },
+  {
+   "type": "timeline",
+   "title": "탄핵 정국 일주일",
+   "items": [
+    {
+     "date": "11.30",
+     "text": "전국법관대표회의, 탄핵 추진 반대 입장 의결"
+    },
+    {
+     "date": "12.2",
+     "text": "약 **260쪽** 탄핵소추안 완성, 민주당 지도부에 보고"
+    },
+    {
+     "date": "12.4",
+     "text": "전국 법원장 **46명** 공동 반대 입장"
+    },
+    {
+     "date": "12.5",
+     "text": "민주당 ‘사법부 불신 성찰이 먼저’ 논평"
+    },
+    {
+     "date": "12.7",
+     "text": "서울중앙지법 단독·부장판사 **판사회의**"
+    },
+    {
+     "date": "12.9",
+     "text": "민주당 의원총회, 연내 처리 수순(보도)"
+    }
+   ],
+   "sources": [
+    "서울경제",
+    "세계일보",
+    "파이낸셜뉴스"
+   ],
+   "photo_subject": "국회의사당 (대한민국)",
+   "photo_query": "National Assembly Proceeding Hall",
+   "photo": {
+    "path": "photo2.jpg",
+    "credit": "Photo: frakorea / CC BY 2.0",
+    "title": "File:Seoul-National.Assembly-02.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "numbers",
+   "title": "숫자로 보는 탄핵",
+   "items": [
+    {
+     "value": "46명",
+     "label": "공동 입장 낸\n전국 법원장"
+    },
+    {
+     "value": "20여 곳",
+     "label": "이달 판사회의\n예정 법원"
+    },
+    {
+     "value": "260쪽",
+     "label": "탄핵소추안\n분량"
+    },
+    {
+     "value": "12.9",
+     "label": "민주당\n의원총회"
+    }
+   ],
+   "sources": [
+    "디지털타임스",
+    "서울경제",
+    "세계일보"
+   ],
+   "photo_subject": "대한민국 대법원",
+   "photo_query": "Supreme Court of Korea",
+   "photo": {
+    "path": "photo3.jpg",
+    "credit": "Photo: Seoul Institute / CC BY 4.0",
+    "title": "File:Supreme Court of Korea (2020).jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "debate",
+   "title": "여야·법원 입장",
+   "lead": "민주당은 **사법부 성찰**을 요구하고, 법원은 탄핵이 부당하다고 맞서고 있어요.",
+   "left": {
+    "label": "더불어민주당",
+    "points": [
+     "법원장 입장은 정치 행위, 법복부터 벗으라(수석대변인)",
+     "사법부 불신부터 성찰해야 한다"
+    ]
+   },
+   "right": {
+    "label": "법원·국민의힘",
+    "points": [
+     "부당한 탄핵에 단호히 반대(법원장)",
+     "탄핵 폭주 중단 촉구(국민의힘)"
+    ]
+   },
+   "foot": "보도에 따르면 이달 전국 20여 개 법원에서 탄핵 반대 취지의 판사회의가 예정돼 있어요. 민주당은 법원행정처장 현안질의도 예고했어요.",
+   "sources": [
+    "디지털타임스",
+    "파이낸셜뉴스",
+    "네이트뉴스"
+   ],
+   "photo_subject": "더불어민주당",
+   "photo_query": "Democratic Party of Korea headquarters"
+  },
+  {
+   "type": "story",
+   "title": "앞으로 절차",
+   "body": [
+    "대법원장 탄핵소추는 국회 본회의에서 **재적의원 과반** 찬성으로 의결돼요. 의결되면 헌법재판소가 심판하고, 재판관 6명 이상이 찬성해야 파면돼요.",
+    "민주당 의석만으로 소추 의결이 가능하다는 분석이 나오는 가운데, 이후엔 **헌재의 판단**과 법원 내부 반발의 확산 여부가 변수로 거론돼요."
+   ],
+   "note": {
+    "label": "주의",
+    "text": "표결은 15일 본회의 등이 거론되지만 보도 기준이며 의총 결과에 따라 달라질 수 있어요."
+   },
+   "sources": [
+    "세계일보",
+    "헌법재판소"
+   ],
+   "photo_subject": "대한민국 헌법재판소",
+   "photo_query": "Constitutional Court of Korea",
+   "photo": {
+    "path": "photo5.jpg",
+    "credit": "Photo: Official White House Photo / Public domain",
+    "title": "File:President Trump addresses the South Korean National Assembly 2017.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "outro",
+   "big": "12.9",
+   "title": "다음에 볼 것\n민주당 의원총회",
+   "body": "민주당은 9일 의총에서 탄핵소추안을 보고하고 발의·처리 일정을 정할 것으로 보도됐어요. 서울중앙지법 판사회의 결과와 다른 법원의 추가 입장 표명도 관전 포인트예요.",
+   "punch": "법원장 46명이 말려도 밀어붙이겠다면, 그 이유부터 국민 앞에 설명해야 한다.",
+   "opinion": "판결에 대한 불만이 탄핵 추진의 배경이라는 해석이 언론에 나오는데, 사실이라면 삼권분립 논란을 피하기 어렵다고 봐요. 법원장과 판사들이 잇따라 반대하는 상황에서 속도를 내려면 국민에게 충분한 설명이 먼저 필요하다고 생각해요.",
+   "sources": [
+    "디지털타임스",
+    "파이낸셜뉴스",
+    "서울신문"
+   ],
+   "photo": {
+    "path": "photo6.jpg",
+    "credit": "Photo: Kimhs5400 / CC BY 4.0",
+    "title": "File:Yeouido2025.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  }
+ ],
+ "reel": {
+  "hook": "법원장 46명이 반대했다",
+  "lines": [
+   {
+    "say": "민주당이 9일 의총에서 소추안을 보고하고 조희대 대법원장 탄핵을 연내 처리할 수순이라고 해요.",
+    "show": {
+     "type": "date",
+     "label": "민주당 의원총회",
+     "value": "12.9",
+     "sub": "연내 처리 수순"
+    }
+   },
+   {
+    "say": "내 눈엔 법원장들이 줄줄이 반대하는데 속도만 내는 건 설득이 부족해 보여요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "반대에도\n속도전?"
+    }
+   },
+   {
+    "say": "민주당은 사법부가 성찰하라고 하고, 법원과 국민의힘은 부당한 탄핵이라고 맞서요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "민주당",
+      "사법부 성찰"
+     ],
+     "b": [
+      "법원·국민의힘",
+      "부당한 탄핵"
+     ]
+    }
+   },
+   {
+    "say": "법원장 46명이 입장을 냈고, 판사회의는 이달 20여 곳에서 예정돼 있어요.",
+    "show": {
+     "type": "number",
+     "label": "공동 입장 낸 법원장",
+     "value": "46",
+     "unit": "명"
+    }
+   },
+   {
+    "say": "내 눈엔 판결에 불만이라고 대법원장을 흔들면 재판 독립 논란이 커질 거예요, 그 피해는 국민 몫일 수 있어요.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "재판 독립\n논란"
+    }
+   }
+  ],
+  "teaser": "법원장 46명의 반대",
+  "yt_title": "조희대 탄핵 연내 처리 수순? 법원장 46명도 반대했다",
+  "comment": "법원장 46명이 반대하는 대법원장 탄핵 추진, 여러분은 어떻게 보시나요? 👇"
+ }
+}
