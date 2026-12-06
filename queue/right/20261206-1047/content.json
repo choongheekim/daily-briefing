@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-06",
+ "code": "IMWOONG",
+ "channel": "right",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "외교부 장관 후보자 · 병역 논란",
+   "title": [
+    "30개월 대신",
+    "6개월 장교?"
+   ],
+   "sub": "임웅순 후보자 석사장교 복무를 둘러싼\n병역 특혜 논란을 정리했어요",
+   "sticker": [
+    "병역",
+    "청문회",
+    "석사장교"
+   ],
+   "sources": [
+    "YTN",
+    "스페셜타임스",
+    "서플"
+   ],
+   "photo_subject": "임웅순",
+   "photo_query": "Korean Ministry of Foreign Affairs building",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: Syced / CC0",
+    "title": "File:Embassy of the Republic of Korea in Tokyo.jpg",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "profile",
+   "title": "임웅순은 누구?",
+   "rows": [
+    [
+     "직책",
+     "국가안보실 제2차장"
+    ],
+    [
+     "지명",
+     "11월 23일 외교부 장관 후보자 지명"
+    ],
+    [
+     "재산",
+     "본인·배우자 합계 약 20억원 신고"
+    ],
+    [
+     "병역",
+     "1990.8~1991.2 석사장교 복무"
+    ],
+    [
+     "청문회",
+     "12월 10일 예정"
+    ]
+   ],
+   "sources": [
+    "코리아센터",
+    "스페셜타임스",
+    "서플"
+   ],
+   "photo_subject": "임웅순",
+   "photo_query": "Cheongwadae Blue House Seoul",
+   "photo": {
+    "path": "photo1.jpg",
+    "credit": "Photo: U.S. Secretary of Defense / CC BY 2.0",
+    "title": "File:190809-D-SV709-0401 (48499261331).jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "석사장교 논란",
+   "body": [
+    "국민의힘 김대식 의원은 임 후보자가 **6개월짜리 석사장교**로 병역을 마쳤지만, 제도의 취지인 지속적 학문연구를 이행하지 않았다고 주장했어요.",
+    "김 의원 측은 후보자가 석사학위를 받을 때 이미 외무공무원이었고, 전역 뒤 **12일 만에 외무부로 복직**했으며 추가 학술 성과가 없다고 지적했어요."
+   ],
+   "note": {
+    "label": "석사장교 제도",
+    "text": "석사학위 소지자가 시험을 거쳐 **6개월 군사교육 뒤 소위로 임관·전역**하던 단기 장교 제도로, 병역 특혜 논란 끝에 1990년대 초 폐지됐어요."
+   },
+   "sources": [
+    "YTN",
+    "스페셜타임스",
+    "서플"
+   ],
+   "photo_subject": "김대식 (1962년)",
+   "photo_query": "Kim Dae-sik politician",
+   "photo": {
+    "path": "photo2.jpg",
+    "credit": "Photo: U.S. Department of State from United States / Public domain",
+    "title": "File:Deputy Secretary Blinken Poses for a Photo With Japanese Foreign Minister K",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "timeline",
+   "title": "논란의 흐름",
+   "items": [
+    {
+     "date": "1990.2",
+     "text": "석사과정 마침, 당시 외무공무원 신분"
+    },
+    {
+     "date": "1990.8.13",
+     "text": "병역휴직 뒤 석사장교로 입영"
+    },
+    {
+     "date": "1991.2.9",
+     "text": "전역, 12일 뒤 외무부 복직했다는 주장"
+    },
+    {
+     "date": "11.23",
+     "text": "이재명 대통령, 임웅순 외교부 장관 후보자 지명"
+    },
+    {
+     "date": "12월 초",
+     "text": "김대식 의원 '학문연구 취지 어겼다' 주장"
+    },
+    {
+     "date": "12.10",
+     "text": "외교부 장관 후보자 인사청문회 예정"
+    }
+   ],
+   "sources": [
+    "스페셜타임스",
+    "코리아센터",
+    "서플"
+   ],
+   "photo_subject": "국회의사당 (대한민국)",
+   "photo_query": "National Assembly Proceeding Hall"
+  },
+  {
+   "type": "numbers",
+   "title": "숫자로 보는 병역",
+   "items": [
+    {
+     "value": "30개월",
+     "label": "당시 일반\n육군 복무기간"
+    },
+    {
+     "value": "6개월",
+     "label": "석사장교\n실제 복무"
+    },
+    {
+     "value": "20억",
+     "label": "후보자 부부\n신고 재산"
+    },
+    {
+     "value": "12.10",
+     "label": "인사청문회\n예정일"
+    }
+   ],
+   "sources": [
+    "코리아센터",
+    "스페셜타임스",
+    "서플"
+   ],
+   "photo_subject": null,
+   "photo_query": null
+  },
+  {
+   "type": "debate",
+   "title": "여야는 어떻게 보나",
+   "lead": "외교부는 **제도에 따른 병역 이행**이라고 설명했고, 후보자 측은 지적을 겸허히 받아들인다는 입장이에요.",
+   "left": {
+    "label": "국민의힘",
+    "points": [
+     "학문연구 취지 어긴 병역 특혜 의혹",
+     "청문회에서 따지겠다는 입장"
+    ]
+   },
+   "right": {
+    "label": "후보자 측",
+    "points": [
+     "당시 제도에 따라 병역 이행",
+     "지적은 겸허히 수용하겠다"
+    ]
+   },
+   "foot": "후보자 측은 석사학위 소지자가 응시할 수 있던 제도라고 설명했고, 학문연구를 지속할 목적의 복무는 아니었다는 지적은 겸허히 받아들인다고 밝혔어요.",
+   "sources": [
+    "YTN",
+    "스페셜타임스",
+    "서플"
+   ],
+   "photo_subject": "국민의힘",
+   "photo_query": "People Power Party Korea"
+  },
+  {
+   "type": "outro",
+   "big": "12.10",
+   "title": "다음에 볼 것\n외교 인사청문회",
+   "body": "임웅순 후보자 청문회는 10일 열릴 예정이에요. 병역 논란과 함께 한미관계 현안, 재산 신고 내용이 **주요 질의**로 예상돼요.",
+   "punch": "청년은 30개월 뛰는데, 외교 수장 후보는 6개월? 병역 앞에서 공정한 설명부터 내놓아야죠.",
+   "opinion": "청년들은 입대 하나에도 인생 계획을 바꿉니다. 그런데 안보를 책임질 외교 수장 후보가 특혜 논란이 컸던 제도로 병역을 마쳤고, 제도 취지를 지키지 않았다는 주장이 나왔어요. 적법 여부와 별개로, 국민이 납득할 설명이 없다면 후보직을 다시 생각해야 한다고 봐요.",
+   "sources": [
+    "YTN",
+    "스페셜타임스",
+    "서플",
+    "코리아센터"
+   ],
+   "photo": {
+    "path": "photo6.jpg",
+    "credit": "Photo: U.S. Department of State from United States / Public domain",
+    "title": "File:Deputy Secretary Blinken Meets With Japanese Foreign Minister Kishida, Japa",
+    "mode": "color",
+    "cy": 0.4
+   }
+  }
+ ],
+ "reel": {
+  "hook": "30개월 대신 6개월 장교?",
+  "lines": [
+   {
+    "say": "임웅순 외교부 장관 후보자가 1990년 석사장교로 6개월 복무한 점을 두고 논란이 일었어요.",
+    "show": {
+     "type": "number",
+     "label": "석사장교 복무",
+     "value": "6",
+     "unit": "개월"
+    }
+   },
+   {
+    "say": "내 눈엔 청년들이 입대로 인생을 걸 때, 이 특혜 논란은 쉽게 넘길 일이 아니에요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "청년 눈높이\n공정한가"
+    }
+   },
+   {
+    "say": "김대식 의원은 학문연구 취지를 어겼다고 주장했고, 후보자 측은 당시 제도에 따른 이행이라고 밝혔어요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "국민의힘",
+      "취지 어겼다"
+     ],
+     "b": [
+      "후보자 측",
+      "제도대로 이행"
+     ]
+    }
+   },
+   {
+    "say": "김 의원 측은 전역 12일 만에 복직했고 추가 학술 성과가 없었다고 지적했어요. 석사장교는 병역 특혜 논란 끝에 폐지된 제도예요.",
+    "show": {
+     "type": "steps",
+     "label": "병역 과정",
+     "items": [
+      [
+       "1990.8",
+       "석사장교 입영",
+       1
+      ],
+      [
+       "1991.2",
+       "전역",
+       1
+      ],
+      [
+       "12일 뒤",
+       "외무부 복직 주장",
+       1
+      ],
+      [
+       "12.10",
+       "청문회",
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "say": "내 눈엔 적법이면 끝은 아니에요. 국민이 납득할 설명이 없다면 외교 수장 자격 논란은 이어질 거예요.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "적법이면\n끝인가"
+    }
+   }
+  ],
+  "teaser": "병역 논란, 해명 부족",
+  "yt_title": "임웅순 6개월 장교 논란, 외교 수장 자격 있나?",
+  "comment": "청년은 30개월, 후보자는 6개월 복무. 이게 공정하다고 보시나요? 👇"
+ }
+}
