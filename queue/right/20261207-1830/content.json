@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-07",
+ "code": "GWANJEO",
+ "channel": "right",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "대통령실 · 관저 비용",
+   "title": [
+    "관저 이사에",
+    "51억 논란"
+   ],
+   "sub": "청와대 관저 첫 출근 날\n비용 51억 원이 공개됐어요",
+   "sticker": [
+    "관저",
+    "51억",
+    "공개요구"
+   ],
+   "sources": [
+    "뉴스1",
+    "파이낸셜뉴스",
+    "뉴스핌"
+   ],
+   "photo_subject": "이재명",
+   "photo_query": "Lee Jae-myung",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: 대한민국 국회 / KOGL Type 1",
+    "title": "File:20220214 현충원 참배.jpg",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "timeline",
+   "title": "관저 입주 경과",
+   "items": [
+    {
+     "date": "12.6",
+     "text": "한남동 관저에서 **청와대 관저**로 입주 마무리"
+    },
+    {
+     "date": "12.7",
+     "text": "김혜경 여사 배웅 속에 관저에서 **첫 출근**"
+    },
+    {
+     "date": "12.7",
+     "text": "인근 주민들에게 **이사떡**을 돌렸다고 청와대가 전함"
+    },
+    {
+     "date": "12.7",
+     "text": "청와대, 관저 정비·이사 비용 **총 51억 원**이라고 밝힘"
+    },
+    {
+     "date": "12.7",
+     "text": "국민의힘, **세부 내역·계약 방식** 공개 요구"
+    },
+    {
+     "date": "12.7",
+     "text": "청와대에서 김민석·정청래 등 4선 **만찬**"
+    }
+   ],
+   "sources": [
+    "파이낸셜뉴스",
+    "경향신문",
+    "뉴스핌",
+    "뉴스1"
+   ],
+   "photo_subject": "청와대",
+   "photo_query": "Blue House Seoul",
+   "photo": {
+    "path": "photo1.jpg",
+    "credit": "Photo: 문화체육관광부 해외문화홍보원 코리아넷 전한 / CC BY-SA 2.0",
+    "title": "File:CheongWaDae 20220407 06.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "51억 원의 구성",
+   "body": [
+    "청와대는 관저 이전 비용이 총 **51억 원**이라고 밝혔어요. 관저 정비와 보수, 이사 비용에 주변 환경 정비까지 포함한 금액이라는 설명이에요.",
+    "다만 항목별 금액과 계약 방식은 아직 공개되지 않았다고 보도돼요."
+   ],
+   "note": {
+    "label": "청와대 해명",
+    "text": "관저 자체 공사만이 아니라 **주변 정비까지 포함**된 금액이라고 밝혔어요."
+   },
+   "sources": [
+    "뉴스1",
+    "아시아투데이",
+    "쿠키뉴스"
+   ],
+   "photo_subject": "청와대",
+   "photo_query": "Cheong Wa Dae main building",
+   "photo": {
+    "path": "photo2.jpg",
+    "credit": "Photo: Official White House Photo / Public domain",
+    "title": "File:Donald and Melania Trump with Moon Jae-in and Mrs. Kim Jung-sook 2017.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "국민의힘의 요구",
+   "body": [
+    "국민의힘은 7일 관저 보수·이사 비용의 **세부 집행 내역**, 계약 방식, 업체 선정 과정을 공개하라고 요구했어요.",
+    "청와대는 관저가 1990년 준공돼 오래됐고 훼손이 많았다고 설명했어요. 엘리베이터 설치 여부 등 구체적인 사항은 확인해 주기 어렵다는 입장이에요."
+   ],
+   "note": {
+    "label": "쟁점",
+    "text": "국민의힘은 **항목별 내역과 계약 방식**을 따져 묻고 있어요."
+   },
+   "sources": [
+    "뉴스핌",
+    "한국경제",
+    "뉴스1"
+   ],
+   "photo_subject": "국민의힘",
+   "photo_query": "People Power Party Korea"
+  },
+  {
+   "type": "debate",
+   "title": "공개냐 해명이냐",
+   "lead": "51억 원이 **관저 정비·이사·주변 정비**를 합친 금액이라는 청와대 설명을 두고 공방이 이어져요.",
+   "left": {
+    "label": "국민의힘",
+    "points": [
+     "세부 내역 공개 요구",
+     "계약 방식도 밝혀야"
+    ]
+   },
+   "right": {
+    "label": "청와대",
+    "points": [
+     "주변 환경 정비 포함 금액",
+     "엘리베이터 등 세부사항은 확인 어려움"
+    ]
+   },
+   "foot": "청와대는 항목별 세부 내역을 구체적으로 밝히지 않았어요.",
+   "sources": [
+    "뉴스핌",
+    "뉴스1",
+    "한국경제"
+   ],
+   "photo_subject": "국회의사당 (대한민국)",
+   "photo_query": "National Assembly Proceeding Hall",
+   "photo": {
+    "path": "photo4.jpg",
+    "credit": "Photo: 광주광역시 / KOGL Type 1",
+    "title": "File:Gwangju Mayor Kang Gi-jung and South Jeolla Province Governor Kim Young-rok",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "outro",
+   "big": "51억",
+   "title": "다음에 볼 것\n세부 내역 공개",
+   "body": "국민의힘이 요구한 **항목별 집행 내역**과 계약 방식을 청와대가 공개할지가 관전 포인트예요.",
+   "punch": "관저 이사에 51억? 내역부터 투명하게 공개하라.",
+   "opinion": "야당 시절 한남동 관저 공사 내역을 공개하라고 요구하던 쪽이 아니었나요. 이사 한 번에 51억이면 항목별 내역과 계약 방식을 국민 앞에 내놓는 게 최소한의 도리라고 봐요. 주변 정비라는 해명만으로는 부족하다고 느껴져요.",
+   "sources": [
+    "뉴스핌",
+    "뉴스1",
+    "한국경제"
+   ]
+  }
+ ],
+ "reel": {
+  "hook": "이사 한 번에 51억?",
+  "lines": [
+   {
+    "say": "이재명 대통령이 청와대 관저에 입주했고, 청와대는 정비·이사 비용이 총 51억 원이라고 밝혔어요.",
+    "show": {
+     "type": "number",
+     "label": "관저 정비·이사 비용",
+     "value": "51",
+     "unit": "억 원"
+    }
+   },
+   {
+    "say": "내 눈엔 이사 한 번에 51억, 국민 세금인데 놀랍게 느껴져요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "이사 한 번에\n51억 혈세"
+    }
+   },
+   {
+    "say": "청와대는 주변 환경 정비까지 포함한 금액이라 하고, 국민의힘은 세부 내역과 계약 방식을 공개하라고 해요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "청와대",
+      "주변 정비 포함"
+     ],
+     "b": [
+      "국민의힘",
+      "내역·계약 공개"
+     ]
+    }
+   },
+   {
+    "say": "다만 항목별 금액과 계약 방식은 아직 공개되지 않았다고 보도돼요.",
+    "show": {
+     "type": "word",
+     "label": "아직 비공개",
+     "text": "항목별\n내역"
+    }
+   },
+   {
+    "say": "내 눈엔 야당 시절 관저 공사 내역 공개를 요구했던 만큼, 이번에도 내역을 밝히는 게 맞아 보여요.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "내역부터\n공개하라"
+    }
+   }
+  ],
+  "teaser": "내역 공개가 먼저다",
+  "yt_title": "이재명 관저 이사 51억, 내역은 왜 안 밝히나?",
+  "comment": "관저 정비·이사 51억, 세부 내역 공개해야 한다고 보시나요? 👇"
+ }
+}
