@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-08",
+ "code": "JANGHC",
+ "channel": "left",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "국민의힘 · 장동혁 발언 분석",
+   "title": [
+    "대통령 호칭",
+    "이름 70%"
+   ],
+   "sub": "5월 이후 발언 1403문장 분석\n직함 없이 이름만 부른 비율 약 70%",
+   "sticker": [
+    "호칭",
+    "발언",
+    "분석"
+   ],
+   "sources": [
+    "경향신문"
+   ],
+   "photo_subject": "장동혁",
+   "photo_query": "Jang Dong-hyuk",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: frakorea / CC BY 2.0",
+    "title": "File:Seoul-National.Assembly-01.jpg",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "story",
+   "title": "1403개 문장 분석",
+   "body": [
+    "경향신문은 장동혁 대표의 공개 발언 가운데 **‘이재명’ 또는 ‘이재명 대통령’이 들어간 문장 1403개**를 분석했다고 보도했어요.",
+    "이 중 **직함 없이 이름만 쓴 문장은 980개(약 70%)**, 직함을 붙인 문장은 423개(약 30%)였어요. 이름만 부른 비율은 5·6월에 90%를 넘었다가 8~9월엔 10%대로 낮아졌고, 11월과 12월 초에 다시 높았다고 해요."
+   ],
+   "note": {
+    "label": "경향신문 분석 기준",
+    "text": "분석 기간과 세부 수치는 **경향신문 보도 기준**이에요. 원문 확인이 필요해요."
+   },
+   "sources": [
+    "경향신문"
+   ],
+   "photo_subject": "장동혁",
+   "photo_query": "Korean People Power Party",
+   "photo": {
+    "path": "photo1.jpg",
+    "credit": "Photo: frakorea / CC BY 2.0",
+    "title": "File:Seoul-National.Assembly-02.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "numbers",
+   "title": "숫자로 보는 호칭",
+   "items": [
+    {
+     "value": "1403개",
+     "label": "분석 대상 문장\n(경향 분석)"
+    },
+    {
+     "value": "약 70%",
+     "label": "직함 없이\n이름만 쓴 비율"
+    },
+    {
+     "value": "980개",
+     "label": "이름만 쓴\n문장 수"
+    },
+    {
+     "value": "12.23",
+     "label": "한동훈 제명\n가처분 심문"
+    }
+   ],
+   "sources": [
+    "경향신문",
+    "주간경향"
+   ],
+   "photo_subject": null,
+   "photo_query": null
+  },
+  {
+   "type": "timeline",
+   "title": "최근 흐름",
+   "items": [
+    {
+     "date": "12.2",
+     "text": "국민의힘 서울 서초동 장외집회, 장 대표 조희대 대법원장 탄핵 추진 비판"
+    },
+    {
+     "date": "12.2",
+     "text": "한동훈 의원, 제명 무효 소송·효력정지 가처분 신청"
+    },
+    {
+     "date": "12.4",
+     "text": "법원, 가처분 심문기일 23일로 지정"
+    },
+    {
+     "date": "12.5",
+     "text": "영주서 ‘이재명 탈옥법’ 규탄대회 개최"
+    },
+    {
+     "date": "12.8",
+     "text": "경향신문, 장 대표 호칭 분석 보도"
+    }
+   ],
+   "sources": [
+    "경향신문",
+    "주간경향",
+    "강원일보"
+   ],
+   "photo_subject": "국민의힘",
+   "photo_query": "National Assembly Proceeding Hall",
+   "photo": {
+    "path": "photo3.jpg",
+    "credit": "Photo: Republic of Korea / CC BY-SA 4.0",
+    "title": "File:President Lee heads to Europe for G7 summit - 55323006917.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "debate",
+   "title": "이 호칭 어떻게 보나",
+   "lead": "장 대표의 대통령 호칭을 두고 **평가가 엇갈려요.**",
+   "left": {
+    "label": "비판 쪽",
+    "points": [
+     "직함 없는 호칭은 품격 문제라는 지적",
+     "야당 대표로서 반말 논란이 있었다는 비판"
+    ]
+   },
+   "right": {
+    "label": "장 대표 측",
+    "points": [
+     "정청래 대표에게도 ‘대표’ 호칭으로 예우했다는 주장",
+     "정권 비판은 야당 대표의 역할이라는 입장"
+    ]
+   },
+   "foot": "이번 경향신문 분석에 대한 국민의힘 공식 입장은 확인하지 못했어요. 문화일보와 MBC도 대통령 호칭 미사용을 보도했지만 집계 기준은 달라요.",
+   "sources": [
+    "경향신문",
+    "문화일보",
+    "MBC"
+   ],
+   "photo_subject": "이재명",
+   "photo_query": "Lee Jae-myung",
+   "photo": {
+    "path": "photo4.jpg",
+    "credit": "Photo: KOREA.NET / CC BY-SA 2.0",
+    "title": "President Lee leaves for Canada for G7 (President Lee Jae-myung will attend the ",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "outro",
+   "big": "12.23",
+   "title": "다음에 볼 것\n한동훈 가처분",
+   "body": "한동훈 의원의 제명 효力정지 가처분 심문이 **12월 23일 오후 3시** 서울남부지법에서 열려요. 한 의원은 제명이 절차와 내용 모두 무효라고 주장하고 있어요.",
+   "punch": "이름 부르는 비율이 70%라는데, 이게 야당 대표의 품격에 맞는지 따져볼 만하지 않나요?",
+   "opinion": "내 눈엔 당내 갈등이 커질 때 대통령 공세가 두드러져 보여요. 호칭은 작은 문제처럼 보여도 정치 언어의 수위를 보여주는 지표라고 생각해요.",
+   "sources": [
+    "경향신문",
+    "주간경향"
+   ]
+  }
+ ],
+ "reel": {
+  "hook": "1403문장, 70%가 이름이었다",
+  "lines": [
+   {
+    "say": "경향신문이 장동혁 대표 발언 중 ‘이재명’이 들어간 문장 1403개를 분석했어요.",
+    "show": {
+     "type": "number",
+     "label": "분석 대상 문장",
+     "value": "1403",
+     "unit": "개"
+    }
+   },
+   {
+    "say": "내 눈엔 이름만 부르는 비율이 꽤 높아 보여요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "직함 없이\n이름 70%"
+    }
+   },
+   {
+    "say": "직함 없이 이름만 쓴 문장은 약 70%, 직함을 붙인 문장은 약 30%였어요.",
+    "show": {
+     "type": "ratio",
+     "label": "이름만 부른 비율",
+     "part": 7,
+     "whole": 10
+    }
+   },
+   {
+    "say": "한동훈 의원 제명 효력정지 가처분 심문은 12월 23일에 열려요.",
+    "show": {
+     "type": "date",
+     "label": "한동훈 제명 가처분 심문",
+     "value": "12.23",
+     "sub": "서울남부지법"
+    }
+   },
+   {
+    "say": "이건 내 해석인데, 호칭은 정치 언어의 수위를 보여주는 지표로 보여요.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "호칭도\n정치 언어"
+    }
+   }
+  ],
+  "teaser": "호칭이 보여주는 수위",
+  "yt_title": "장동혁 ‘이재명’ 호칭 70%? 1403문장 분석",
+  "comment": "대통령 호칭 논란, 여러분은 어떻게 보세요? 👇"
+ }
+}
