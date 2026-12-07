@@ -1,0 +1,193 @@
+{
+ "date": "2026-12-07",
+ "code": "KANGYJ",
+ "channel": "right",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "인사청문 · 문체부 장관 후보자",
+   "title": [
+    "스쿨존 비판했던",
+    "강유정, 본인은?"
+   ],
+   "sub": "스쿨존 과태료 8건 보도에\n후원금 1억5천만원 고발까지 정리했어요",
+   "sticker": [
+    "과태료",
+    "전별금",
+    "고발"
+   ],
+   "sources": [
+    "조선일보",
+    "파이낸셜뉴스",
+    "뉴스1"
+   ],
+   "photo_subject": "강유정",
+   "photo_query": "Kang Yu-jung",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: LandAndTree / CC0",
+    "title": "File:Gunpo City Hosu-ro School Zone 20240722.jpg",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "story",
+   "title": "스쿨존 과태료 8건",
+   "body": [
+    "강유정 후보자는 2024년 박장범 당시 KBS 사장 후보자의 스쿨존 위반을 비판한 바 있어요.",
+    "조선일보 등은 국민의힘 김석기 의원실 자료를 인용해, 후보자 명의 차량의 2022~2025년 과태료 24건 중 **스쿨존 속도·신호 위반이 8건**이라고 보도했어요."
+   ],
+   "note": {
+    "label": "후보자 측 입장",
+    "text": "후보자 측은 **모든 과태료가 자가 운전은 아니라며**, 명의자로서 세심히 살피지 못한 점을 사과했어요."
+   },
+   "sources": [
+    "조선일보",
+    "파이낸셜뉴스"
+   ],
+   "photo_subject": "강유정",
+   "photo_query": "School zone Korea",
+   "photo": {
+    "path": "photo1.jpg",
+    "credit": "Photo: LandAndTree / CC0",
+    "title": "File:Dong-gu Daejeon City Baekryong-ro Road School Zone 20240731 (02).jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "1억5천만원 전별금",
+   "body": [
+    "보도에 따르면 후보자는 2025년 6월 의원직을 내려놓으며 남은 후원금 약 **1억5113만원**을 보좌진 9명에게 전별금 명목으로 지급했어요.",
+    "지난달 30일 한 시민이 정치자금법 위반 혐의로 고발했고, 서울경찰청이 지난 3일 종로경찰서에 사건을 배당했어요."
+   ],
+   "note": {
+    "label": "쟁점",
+    "text": "후보자 측은 **갑작스러운 자리 이동으로 직원들이 직을 잃게 돼 지급**했다고 해명했어요. 수사 결과는 나오지 않았어요."
+   },
+   "sources": [
+    "뉴스1",
+    "세계일보",
+    "서울경제"
+   ],
+   "photo_subject": "국회의사당 (대한민국)",
+   "photo_query": "National Assembly Proceeding Hall"
+  },
+  {
+   "type": "numbers",
+   "title": "숫자로 보는 논란",
+   "items": [
+    {
+     "value": "8건",
+     "label": "스쿨존 속도·\n신호 과태료"
+    },
+    {
+     "value": "1.5억",
+     "label": "보좌진에게 준\n후원금"
+    },
+    {
+     "value": "9명",
+     "label": "전별금 받은\n보좌진"
+    },
+    {
+     "value": "1건",
+     "label": "정치자금법\n위반 고발"
+    }
+   ],
+   "sources": [
+    "조선일보",
+    "뉴스1",
+    "세계일보"
+   ],
+   "photo_subject": null,
+   "photo_query": null,
+   "photo": {
+    "path": "photo3.jpg",
+    "credit": "Photo: LandAndTree / CC0",
+    "title": "File:Daejeon City Baekryong-ro Road 20240731 (02).jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "outro",
+   "big": "청문회",
+   "title": "다음에 볼 것\n강유정 청문회",
+   "body": "강유정 후보자 인사청문회는 11일 오전 10시 열릴 예정이에요. 과태료와 전별금 논란에 대한 해명이 나올지 지켜봐야 해요. 정치자금법 고발 수사도 이어져요.",
+   "punch": "남의 스쿨존 위반은 송곳 검증하더니, 자기 명의 과태료 8건엔 어떤 답을 내놓을지 청문회에서 지켜볼 일이에요.",
+   "opinion": "스쿨존 위반을 비판했던 만큼 본인 명의 과태료 8건에도 같은 기준이 필요하다고 봐요. 직접 운전 여부는 확인되지 않았지만, 전별금 고발까지 겹쳐 청문회에서 분명한 설명이 있어야 한다고 생각해요.",
+   "sources": [
+    "조선일보",
+    "파이낸셜뉴스",
+    "뉴스1",
+    "서울경제",
+    "세계일보"
+   ],
+   "photo": {
+    "path": "photo4.jpg",
+    "credit": "Photo: LandAndTree / CC0",
+    "title": "File:Daejeon City Baekryong-ro Road 20240731 (01).jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  }
+ ],
+ "reel": {
+  "hook": "스쿨존 비판한 사람이 8건?",
+  "lines": [
+   {
+    "say": "강유정 문체부 장관 후보자 명의 차량의 스쿨존 속도·신호 과태료가 8건이라고 조선일보가 보도했어요.",
+    "show": {
+     "type": "number",
+     "label": "스쿨존 과태료",
+     "value": "8",
+     "unit": "건"
+    }
+   },
+   {
+    "say": "내 눈엔 남에게 댄 잣대를 본인에게도 댈지가 관건으로 보여요. 직접 운전했는지는 확인되지 않았어요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "같은 잣대\n본인에게도?"
+    }
+   },
+   {
+    "say": "의원 시절 남은 후원금 약 1억5천만원을 보좌진 9명에게 전별금으로 줘 정치자금법 위반 고발이 접수됐어요.",
+    "show": {
+     "type": "number",
+     "label": "보좌진 전별금",
+     "value": "1.5억",
+     "unit": "원"
+    }
+   },
+   {
+    "say": "후보자 측은 직원들이 직을 잃게 돼 지급했다고 해명했고, 고발인은 액수가 통상 수준을 벗어났다고 주장해요. 수사 결과는 아직 없어요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "후보자 측",
+      "직원 퇴직 위로 취지"
+     ],
+     "b": [
+      "고발인",
+      "통상 수준 벗어났다 주장"
+     ]
+    }
+   },
+   {
+    "say": "한준호 후보자 청문회가 10일, 강유정 후보자는 11일이에요. 이건 제 해석인데, 의혹마다 해명이 분명히 나와야 한다고 봐요.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "10일·11일 청문회\n해명이 관건"
+    }
+   }
+  ],
+  "teaser": "과태료 8건 전별금 고발",
+  "yt_title": "스쿨존 비판했던 강유정, 과태료 8건 보도",
+  "comment": "스쿨존 과태료 8건 보도와 전별금 고발, 장관 자격에 영향 있다고 보시나요? 👇"
+ }
+}
