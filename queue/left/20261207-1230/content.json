@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-07",
+ "code": "JEONGJS",
+ "channel": "left",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "국민의힘 · 내란특수본",
+   "title": [
+    "내란특수본은",
+    "사골 우려먹기?"
+   ],
+   "sub": "특수본 수사를 '내란몰이'라 부른\n정점식 원내대표 발언 정리",
+   "sticker": [
+    "내란",
+    "특수본",
+    "공방"
+   ],
+   "sources": [
+    "연합뉴스",
+    "서울신문"
+   ],
+   "photo_subject": "정점식",
+   "photo_query": "Jeong Jeom-sik",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: Dmthoth / CC BY-SA 3.0",
+    "title": "File:Main conference room of South korean national assembly building.JPG",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "story",
+   "title": "7일 정점식 발언",
+   "body": [
+    "국민의힘 정점식 원내대표는 7일 최고위원회의에서 이재명 정부의 **내란특별수사본부** 수사를 사골 우려먹기식이라고 비판했어요(서울신문·SBS).",
+    "정 원내대표는 정부가 **내란몰이에 중독**됐다고 주장했어요. 이재명 대통령이 4일 특수본 사무실을 찾아 철저한 조사를 당부한 것은 수사 개입이라고 주장했고, 6일 조사받은 추경호 대구시장 관련 의혹은 계엄과 무관하다고 주장했어요."
+   ],
+   "note": {
+    "label": "출처 범위",
+    "text": "발언은 서울신문·SBS 등 보도 기준이며, 정 원내대표 주장은 검증된 사실이 아니에요."
+   },
+   "sources": [
+    "서울신문",
+    "SBS"
+   ],
+   "photo_subject": "정점식",
+   "photo_query": "People Power Party Korea",
+   "photo": {
+    "path": "photo1.jpg",
+    "credit": "Photo: 고려 / CC BY 4.0",
+    "title": "File:Flower wreaths to express support for Prosecutor General Yoon Seok-youl sta",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "timeline",
+   "title": "특수본까지",
+   "items": [
+    {
+     "date": "8.24",
+     "text": "권창영 2차 종합특검이 수사 결과 발표, 상설 특수본 필요 입장"
+    },
+    {
+     "date": "9.27",
+     "text": "이재명 대통령이 특수본 검토 지시(보도)"
+    },
+    {
+     "date": "11.30",
+     "text": "중수청·경찰청 합동 내란특수본 출범(보도)"
+    },
+    {
+     "date": "12.6",
+     "text": "추경호 대구시장, 직권남용 혐의 피의자로 약 11시간 반 조사(보도)"
+    },
+    {
+     "date": "12.7",
+     "text": "정점식 '사골 우려먹기식 수사' 비판"
+    }
+   ],
+   "sources": [
+    "연합뉴스",
+    "세계일보"
+   ],
+   "photo_subject": "대한민국 국회",
+   "photo_query": "National Assembly Proceeding Hall",
+   "photo": {
+    "path": "photo2.jpg",
+    "credit": "Photo: 서울특별시 소방재난본부 / CC BY-SA 4.0",
+    "title": "File:20140808다문화가족과 함께119서울투어98.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "국힘의 반복 논리",
+   "body": [
+    "장동혁 대표는 대통령이 내란특수본 구성을 검토한다는 보도가 나오자 **내란 타령**을 언제까지 하느냐는 취지로 비판했고, 조희대 대법원장을 겨냥한 것이라고 주장했다고 보도됐어요.",
+    "나경원 의원은 당시 내란 수사를 두고 **내란 사골국**이라는 표현으로 비판했다고 전해졌어요."
+   ],
+   "note": {
+    "label": "함께 나온 지적",
+    "text": "특수본이 경찰·중수청 중심의 다섯 번째 내란 수사 조직이라는 점을 짚는 보도도 있어요."
+   },
+   "sources": [
+    "위키트리",
+    "법률신문"
+   ],
+   "photo_subject": "장동혁",
+   "photo_query": "Jang Dong-hyuk"
+  },
+  {
+   "type": "debate",
+   "title": "특수본 어떻게 보나",
+   "lead": "내란 수사를 두고 **정치 공세냐, 미완의 청산이냐**로 공방이 이어지고 있어요.",
+   "left": {
+    "label": "국민의힘",
+    "points": [
+     "이미 한 수사의 반복이라는 주장",
+     "대통령 방문은 수사 개입이라는 주장"
+    ]
+   },
+   "right": {
+    "label": "정부·더불어민주당",
+    "points": [
+     "대통령, 충분한 진상 규명 필요 당부",
+     "한병도, 정기국회 뒤 12월 임시회 소집 방침"
+    ]
+   },
+   "foot": "정부 측 입장은 대통령의 특수본 방문 발언과 한병도 원내대표의 임시회 방침 보도 기준이에요. 특수본 수사는 진행 중이에요.",
+   "sources": [
+    "연합뉴스",
+    "inews24"
+   ],
+   "photo_subject": "한병도",
+   "photo_query": "Han Byung-do",
+   "photo": {
+    "path": "photo4.jpg",
+    "credit": "Photo: 델리민주 [더불어민주당] / CC BY 4.0",
+    "title": "File:Han Byung-do's Portrait (2026.5).jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "outro",
+   "big": "12.9",
+   "title": "다음에 볼 것\n특수본 수사와 임시회",
+   "body": "정기국회 종료(9일) 뒤 12월 임시회 소집 여부와 특수본의 추가 조사가 관전 포인트예요.",
+   "punch": "수사가 겹친다는 불만이 있다면 수사 성과로 답할 일이에요. 책임을 묻는 일을 '몰이'라 부르기 전에 설명부터 듣고 싶어요.",
+   "opinion": "내란 관련 재판이 이어지는 와중에 수사를 '몰이'라 부르는 건 책임 규명을 미루려는 것처럼 보인다고 봐요. 수사가 겹친다는 지적은 새 혐의와 성과로 답하면 될 일이라고 생각해요. 국회가 있을 자리는 길바닥이 아니라고 봐요.",
+   "sources": [
+    "연합뉴스",
+    "서울신문",
+    "inews24"
+   ],
+   "photo": {
+    "path": "photo5.jpg",
+    "credit": "Photo: 고려 / CC BY 4.0",
+    "title": "File:Flower wreaths to express support for Prosecutor General Yoon Seok-youl sta",
+    "mode": "color",
+    "cy": 0.4
+   }
+  }
+ ],
+ "reel": {
+  "hook": "내란 수사가 사골이라고요?",
+  "lines": [
+   {
+    "say": "정점식 국민의힘 원내대표가 7일 최고위원회의에서 내란특수본을 사골 우려먹기식 수사라고 비판했다고 보도됐어요.",
+    "show": {
+     "type": "word",
+     "label": "7일 발언",
+     "text": "사골\n우려먹기"
+    }
+   },
+   {
+    "say": "내 눈엔 수사 내용보다 수사 자체를 탓하는 걸로 보여요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "수사 내용보다\n수사 자체를 탓?"
+    }
+   },
+   {
+    "say": "국민의힘은 반복 수사에 수사 개입이라 주장하고, 대통령은 충분한 진상 규명이 필요하다고 당부했어요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "국민의힘",
+      "반복·개입 주장"
+     ],
+     "b": [
+      "대통령",
+      "진상 규명 당부"
+     ]
+    }
+   },
+   {
+    "say": "특수본은 9월 대통령 검토 지시 보도 뒤 11월 30일 출범했고, 6일엔 추경호 시장이 직권남용 혐의 피의자로 조사받았다고 보도됐어요.",
+    "show": {
+     "type": "steps",
+     "label": "특수본 흐름",
+     "items": [
+      [
+       "9.27",
+       "대통령 검토 지시",
+       1
+      ],
+      [
+       "11.30",
+       "특수본 출범",
+       1
+      ],
+      [
+       "12.6",
+       "추경호 조사",
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "say": "이건 해석인데, 수사가 겹친다는 비판엔 수사 범위와 성과로 답하는 게 먼저라고 봐요.",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "비판엔\n성과로 답을"
+    }
+   }
+  ],
+  "teaser": "답은 수사 성과예요",
+  "yt_title": "정점식 '내란특수본은 사골 우려먹기', 쟁점은?",
+  "comment": "내란 수사 계속 vs 내란몰이 중단, 여러분은 어느 쪽이세요? 👇"
+ }
+}
