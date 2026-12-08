@@ -1,0 +1,210 @@
+{
+ "date": "2026-12-08",
+ "code": "HANGANG",
+ "channel": "left",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "서울시 · 한강버스 의혹",
+   "title": [
+    "한강버스",
+    "수사로 넘어갔다"
+   ],
+   "sub": "권익위가 금전수수·자료폐기 신고를\n공수처·경찰에 보내기로 했어요",
+   "sticker": [
+    "권익위",
+    "송부",
+    "수사"
+   ],
+   "sources": [
+    "연합뉴스",
+    "뉴스핌"
+   ],
+   "photo_subject": "오세훈",
+   "photo_query": "Oh Se-hoon",
+   "photo": {
+    "path": "photo0.jpg",
+    "credit": "Photo: 서울특별시 소방재난본부 / CC BY-SA 4.0",
+    "title": "File:20100525오세훈 서울특별시장 보라매안전체험관 방문15.jpg",
+    "mode": "color",
+    "cy": 0.35
+   }
+  },
+  {
+   "type": "story",
+   "title": "무슨 일이에요?",
+   "body": [
+    "국민권익위원회는 서울시 **한강버스사업 관련 부패 신고** 사건을 고위공직자범죄수사처와 경찰청에 보내기로 했다고 8일 밝혔어요. 전원위원회는 7일 수사가 필요하다고 의결했어요(연합뉴스).",
+    "신고 내용은 전 한강사업추진단장의 **금전수수 의혹**, 그리고 서울시 고위관계자가 수사의뢰 중단과 **조사자료 폐기**를 지시했다는 의혹이에요."
+   ],
+   "note": {
+    "label": "확인 범위",
+    "text": "송부 이유와 세부 판단은 기사 보도 기준이며, 수사 결과로 확인된 사실은 아직 없어요."
+   },
+   "sources": [
+    "연합뉴스",
+    "뉴스핌"
+   ],
+   "photo_subject": "국민권익위원회",
+   "photo_query": "Anti-Corruption and Civil Rights Commission Korea",
+   "photo": {
+    "path": "photo1.jpg",
+    "credit": "Photo: Republic of Korea / CC BY-SA 4.0",
+    "title": "File:Hangang Bus Magok Station 20250918 (01).jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "story",
+   "title": "그동안의 경과",
+   "body": [
+    "이 의혹은 한강버스 선박 건조 계약 과정의 **리베이트 의혹**에서 불거졌어요. 서울시는 10월 서울경찰청에 정식 수사를 의뢰했어요.",
+    "더불어민주당은 10월 29일 오세훈 시장을 허위사실 공표 혐의로 서울경찰청에 고발했고, 서울시는 정치공세라고 반발했어요."
+   ],
+   "note": {
+    "label": "제보자 측 주장",
+    "text": "제보자 측은 조사 자료 폐기 지시 가능성이 높다고 주장하며 오 시장을 공수처에 고발했다고 밝혔어요."
+   },
+   "sources": [
+    "SBS Biz",
+    "뉴스토마토",
+    "koreancenter"
+   ],
+   "photo_subject": "한강버스",
+   "photo_query": "Hangang Bus Seoul",
+   "photo": {
+    "path": "photo2.jpg",
+    "credit": "Photo: Lee Jeong Woo/Ministry of Culture, Sports and Tourism / CC BY-SA 4.0",
+    "title": "File:Hangang Bus (103) - 1.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "debate",
+   "title": "서울시 vs 민주당",
+   "lead": "서울시는 민주당 고발을 정치공세라며 반발하고 있어요.",
+   "left": {
+    "label": "서울시·오세훈",
+    "points": [
+     "리베이트가 SH 직원에게 갔다는 단서 없다",
+     "민주당 고발은 정치공세다"
+    ]
+   },
+   "right": {
+    "label": "민주당·제보자",
+    "points": [
+     "감사 결과를 사실과 다르게 설명했다",
+     "조사 자료 폐기 지시 가능성 제기"
+    ]
+   },
+   "foot": "시장은 국정감사에서 SH 직원에게 리베이트가 갔다는 단서가 없다고 밝혔어요. 사실 여부는 수사로 가려져요.",
+   "sources": [
+    "뉴스토마토",
+    "koreancenter",
+    "SBS Biz"
+   ],
+   "photo_subject": "서울특별시청",
+   "photo_query": "Seoul City Hall",
+   "photo": {
+    "path": "photo3.jpg",
+    "credit": "Photo: Mobius6 / CC BY-SA 4.0",
+    "title": "File:Seoul City Hall 20190608 001.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  },
+  {
+   "type": "outro",
+   "big": "수사",
+   "title": "다음에 볼 것\n공수처·경찰 착수",
+   "body": "공수처와 경찰이 사건을 어떻게 배당하고 누구를 조사할지가 관건이에요. 의혹의 실체는 수사로 확인돼야 해요.",
+   "punch": "혈세 들어간 한강버스에 뒷돈·자료폐기 의혹이라니. 수사 앞에선 시장도 예외 없어야 해요.",
+   "opinion": "세금과 공공자금이 들어간 사업에서 금전수수와 자료폐기 의혹이 나왔어요. 서울시는 정치공세라 하지만 해명은 수사기관 앞에서 하면 돼요. 권력자라고 봐주는 수사, 이번엔 없어야 해요.",
+   "sources": [
+    "연합뉴스",
+    "뉴스핌",
+    "뉴스토마토",
+    "SBS Biz"
+   ],
+   "photo": {
+    "path": "photo4.jpg",
+    "credit": "Photo: Endearing9721 / CC0",
+    "title": "File:Seoul Central District Prosecutors' Office 2026.jpg",
+    "mode": "color",
+    "cy": 0.4
+   }
+  }
+ ],
+ "reel": {
+  "hook": "한강버스, 수사대로 넘어갔다",
+  "lines": [
+   {
+    "say": "권익위가 한강버스 금전수수·자료폐기 신고를 공수처와 경찰에 보내기로 했어요.",
+    "show": {
+     "type": "word",
+     "label": "권익위 결정",
+     "text": "공수처\n경찰 송부"
+    }
+   },
+   {
+    "say": "내 눈엔 세금 들어간 사업에 뒷돈 의혹이 나온 것 자체가 가볍지 않아요.",
+    "show": {
+     "type": "opinion",
+     "tag": "1",
+     "text": "혈세 사업에\n뒷돈 의혹"
+    }
+   },
+   {
+    "say": "제보자 측은 자료 폐기 지시 가능성을 주장하고, 서울시는 민주당 고발을 정치공세라고 해요.",
+    "show": {
+     "type": "vs",
+     "a": [
+      "제보자 측",
+      "자료 폐기 가능성"
+     ],
+     "b": [
+      "서울시",
+      "정치공세라 반발"
+     ]
+    }
+   },
+   {
+    "say": "서울시는 10월 서울경찰청에 수사를 의뢰했고, 권익위 전원위원회는 7일 송부를 의결했어요.",
+    "show": {
+     "type": "steps",
+     "label": "수사 경과",
+     "items": [
+      [
+       "10월",
+       "서울시 경찰 수사의뢰",
+       1
+      ],
+      [
+       "12.7",
+       "권익위 전원위 의결",
+       1
+      ],
+      [
+       "12.8",
+       "공수처·경찰 송부",
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "say": "묻고 싶어요. 정치공세라면 수사에서 깨끗하게 밝히면 되지 않나요?",
+    "show": {
+     "type": "opinion",
+     "tag": "2",
+     "text": "떳떳하면\n수사로 답하라"
+    }
+   }
+  ],
+  "teaser": "시장도 수사 예외 없다",
+  "yt_title": "한강버스 금전수수 의혹, 공수처·경찰로 넘어갔다",
+  "comment": "한강버스 의혹, 철저히 수사해야 한다 vs 정치공세다. 어느 쪽이세요? 👇"
+ }
+}
